@@ -192,6 +192,12 @@
       var ngs=nv.querySelectorAll('.gplay');
       if(ngs.length){ for(var ni=0;ni<ngs.length;ni++) ngs[ni].style.display='none'; nv.style.setProperty('--nbh','40px'); }
     }
+    /* 11/29（sa1129/17-en-cta-audit.md）：iPhone・iPad の人には、トップのヒーローと最後の行の Play のバッジも出さない。11/24 の前と同じ
+       「丸いボタン＋App Store」の形に戻す（.nav のある13のトップだけ）。Mac・Windows・Android と ?ref=test-android は今のまま。 */
+    if(nv&&!nvT&&(device==='iphone'||device==='ipad')){
+      var hgs=document.querySelectorAll('.fhero .gplay, .gplay[data-pos="hero"], .gplay[data-pos="end"]');
+      for(var hi=0;hi<hgs.length;hi++) hgs[hi].style.display='none';
+    }
   }catch(e){}
   /* 11/25（android-cta-1124.md）：Android の人には、頁の中の App Store のバッジ（cta-top・本文・最後）を、その言語の Google Play のバッジと
      Play のリンクに替える。同じ <a> のまま href・画像・alt だけ替える（下に固定のボタンの見張りが同じ <a> を見ているため）。
