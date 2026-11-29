@@ -3,7 +3,8 @@
    送るのは：開いたページ・参照元のドメイン・?ref= の値・言語（頁の言語とブラウザの表示言語の2字）・端末の種類（iphone などの1語）・App Store を押したか。
    11/20 から：どの AI・検索から来たか（chatgpt などの1語）・utm_source の値・アプリの中のブラウザか（instagram などの1語）。
    d10 から：どこまで読んだか（h2・50・90 の1語。site_scroll）。
-   11/24 から：読み込んだときに画面に出ていたか（visible・hidden・prerender の1語）と読み込みの種類（navigate など）、初めて画面に出たか（site_seen）。 */
+   11/24 から：読み込んだときに画面に出ていたか（visible・hidden・prerender の1語）と読み込みの種類（navigate など）、初めて画面に出たか（site_seen）。
+   11/29 から：ブラウザの時間帯の名前（America/New_York などの1語。tz）。国ごとに数えるため。 */
 (function(){
   var KEY='phc_B8s9xLNrx8Eg8DPWqLQDN3WGHBEbQwqpQiXDKTxxVJY4', HOST='https://us.i.posthog.com/i/v0/e/';
   var ss; try{ss=window.sessionStorage;}catch(e){}
@@ -68,6 +69,9 @@
 
   /* ブラウザの表示言語の最初の2字だけ（ko・ja など）。サイトの計測は IP も国も持たないので、韓国語の人がどの頁に来たかをこれで見る。 */
   var blang=''; try{ blang=String((navigator.languages&&navigator.languages[0])||navigator.language||'').slice(0,2).toLowerCase(); }catch(e){}
+  /* ブラウザの時間帯の名前（America/New_York など・11/29）。サイトの計測は IP も国も持たないので、米国の人の押す割合などを国ごとにこれで見る。
+     端末の時間帯の設定の名前だけで、位置情報や IP からは調べない。send の共通の項目なので、site_view・site_store_click・site_play_click ほか全部に載る。 */
+  var tz=''; try{ tz=String(Intl.DateTimeFormat().resolvedOptions().timeZone||'').replace(/[^A-Za-z0-9_+\-\/]/g,'').slice(0,40); }catch(e){}
 
   /* 言語の案内（c21・11/20）：ブラウザの言語と頁の言語が違い、その言語の同じ頁が hreflang にあるときだけ、上に1行のリンクを出す。自動で飛ばさない。
      / と /faq.html は頁の中の言語バナーがあるので出さない。半分の人にだけ出す（lh=on／off）＝出したときに押す割合が上がるか下がるかを比べる。
@@ -97,7 +101,7 @@
 
   function send(ev,props){
     var p={distinct_id:sid,$process_person_profile:false,site:true,host:location.hostname,path:location.pathname,
-      lang:document.documentElement.lang||'',blang:blang,src:src,landing:land,ref_domain:internal?'(内部)':(refHost||'(なし)'),ref_tag:tag,ref_utm:utm,ai:ai,inapp:inapp,lh:lh};
+      lang:document.documentElement.lang||'',blang:blang,src:src,landing:land,ref_domain:internal?'(内部)':(refHost||'(なし)'),ref_tag:tag,ref_utm:utm,ai:ai,inapp:inapp,lh:lh,tz:tz};
     for(var k in props) p[k]=props[k];
     var body=JSON.stringify({api_key:KEY,event:ev,properties:p,timestamp:new Date().toISOString()});
     try{ if(navigator.sendBeacon&&navigator.sendBeacon(HOST,new Blob([body],{type:'text/plain'}))) return; }catch(e){}
