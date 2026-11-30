@@ -3,6 +3,14 @@
   <channel>
     <title>minulo for Mac</title>
     <item>
+      <title>minulo 1.4.4</title>
+      <pubDate>Mon, 30 Nov 2026 06:10:45 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ayumu-kitabayashi/feedminus-support/releases/download/mac-v1.4.4/minulo.dmg" type="application/octet-stream" sparkle:edSignature="wBSY3un1fWT3d0BPyADa2z5loZaS355q4sg++OhveQYnl2XBAjRN5UD+GHgFUKSD0NnD1W/3Wwoz8WeF2+nkBw==" length="4251041"/>
+    </item>
+    <item>
       <title>minulo 1.4.3</title>
       <pubDate>Tue, 24 Nov 2026 02:58:06 +0000</pubDate>
       <sparkle:version>13</sparkle:version>
