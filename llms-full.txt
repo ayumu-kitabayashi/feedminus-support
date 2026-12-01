@@ -312,7 +312,7 @@ Source page: https://minulo.app/en/free-reels-blocker.html (日本語「イン�
 - Reelmute (Japanese App Store name: リールとショートを非表示): you can use the hiding features for free; DMs-only, hiding suggested posts and locking the original apps are Premium.
 - Awhile: Instagram only. You can filter for free; Premium is paid.
 - UNDOOMED: many features free; Plus and Pro add more. Its App Store page does not list exactly which filters are free.
-- ScreenZen: all features free (only optional tips). Adds a delay before an app opens; does not hide Reels.
+- ScreenZen: all features free (only optional tips). Adds a delay before an app opens. Since version 4.0.0 (September 2026) its Minimal mode hides Reels and Shorts; on iPhone it shows each network's website inside ScreenZen.
 - YouTube's Shorts feed limit: built in and free; can be set to 0 minutes, but an adult account can turn it off again.
 - iPhone Screen Time: built in and free; with a Screen Time passcode and Block at End of Limit it is strict, but it blocks the whole app, so Instagram DMs are blocked too.
 
