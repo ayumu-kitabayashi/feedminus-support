@@ -235,6 +235,26 @@
           }catch(e){}
         })(bims[bi]);
       }
+      /* 12/1（INT2 §49）：トップの丸いボタン（hero・for・price の .pillcta）と下の固定の帯（.fdock-btn）は画像の無いリンクなので上で替わらない。
+         Android の人（と ?ref=test-android）には同じく Play のリンクにし、文字に「App Store」があれば「Google Play」に。iPhone・Mac・パソコンは今のまま。 */
+      var pls=document.querySelectorAll('a.pillcta[href*="apps.apple.com"][href*="id6809352229"], a.fdock-btn[href*="apps.apple.com"][href*="id6809352229"]');
+      for(var pj=0;pj<pls.length;pj++){
+        try{
+          var pa=pls[pj], pc=new URL(pa.href).searchParams.get('ct')||(page+'-'+(pa.getAttribute('data-pos')||'pill'));
+          pa.href=playRef(pc);
+          for(var pn=pa.firstChild;pn;pn=pn.nextSibling){ if(pn.nodeType===3&&pn.nodeValue.indexOf('App Store')>=0){ pn.nodeValue=pn.nodeValue.replace('App Store','Google Play'); break; } }
+        }catch(e){}
+      }
+      /* 12/1（android-sources-1201.md）：Play と App Store のバッジが同じ行にある所（13のトップと日本語のトップ / のヘッダー・ヒーロー・最後）は、
+         Android の人には App Store のバッジを出さない（Android で App Store を押した人が9日で4人・Play は日本語のトップで0）。iPhone・Mac は今のまま。 */
+      var gps=document.querySelectorAll('a.gplay, a[href^="'+PLAY+'"]');
+      for(var gq=0;gq<gps.length;gq++){
+        try{
+          var par=gps[gq].parentNode; if(!par) continue;
+          var ass=par.querySelectorAll('a[href*="apps.apple.com"][href*="id6809352229"]');
+          for(var ar=0;ar<ass.length;ar++){ if(ass[ar].parentNode===par && !ass[ar].classList.contains('pillcta') && !ass[ar].classList.contains('fdock-btn')) ass[ar].style.display='none'; }
+        }catch(e){}
+      }
     }
   }catch(e){}
   /* 11/25（android-cta-1124.md の2つ目）：頁の中の Android の人にだけ出る注記（<span data-os="android">。頁の中の小さなスクリプトが
