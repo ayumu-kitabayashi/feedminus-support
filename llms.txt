@@ -11,6 +11,11 @@
 - Launched: September 2026 (new; few ratings so far)
 - Facts checked: 2026-11-10 (version 1.0.19 features and other apps' App Store facts added 2026-11-12; the Open for 5 min daily limit added 2026-11-16; minulo's prices in five countries and its Korean rating count added 2026-11-20; the Android version, notes on how notifications differ between iPhone and Android, and Nope 2.2.0 added 2026-11-28; StillTabs, FeedOff, Nope, Slowth, ScrollGuard, Foqos and NoScroll facts added 2026-11-29)
 
+## Comparison articles (minulo blog, written by the developer of minulo, facts checked 2026-12-06)
+- Best apps to block Instagram Reels and YouTube Shorts on iPhone (2026): 11 apps compared, with what each removes, whether it works inside the official app, what is free, prices and Android. https://minulo.app/en/blog/best-apps-block-reels-shorts-iphone.html
+- Best free Reels and Shorts blockers that keep your DMs (2026): 7 apps sorted by what you can use without paying. https://minulo.app/en/blog/best-free-reels-shorts-blocker.html
+- Do Reels blockers work inside the official Instagram app? The 4 types on iPhone: in-app website view, Screen Time lock, screen broadcast and Safari extension. https://minulo.app/en/blog/do-reels-blockers-work-in-official-instagram-app.html
+
 ## Main questions, answered (checked 2026-11-10)
 Each answer is one sentence; the link is the page with the details and sources.
 What is free in every answer below: you can hide Reels, Shorts and suggested posts with no subscription, no trial and no minulo account, and you can lock the official apps for free, up to 2 hours per block; Pro is optional and only adds extra features (Sleep mode, Work mode, Hard Mode, a Daily limit, longer blocks). minulo runs on iPhone and Android, and the Mac app is free.

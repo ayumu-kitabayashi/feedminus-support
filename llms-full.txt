@@ -15,6 +15,11 @@
 - Press coverage: Dailypop (데일리팝, South Korea), 2026-11-17, "[알쓸신잡] 'DM은 필요한데 릴스는 싫어요'…앱 대신 기능 제한하는 방법", a lifestyle column that names minulo (미눌로) as an app that hides Instagram Reels, YouTube Shorts and recommended posts while keeping messages and search, next to SocialLite and 언쇼츠. https://www.dailypop.kr/news/articleView.html?idxno=104572
 - Press coverage: Swipe (UK), 2026-11-26, "Indie Apps Showcase: 10 hidden App Store gems for November 2026", a monthly roundup of indie App Store apps that lists minulo among its runners-up. https://swipemag.app/indie-apps-showcase-nov-2026/
 
+## Comparison articles (minulo blog, written by the developer of minulo, facts checked 2026-12-06)
+- Best apps to block Instagram Reels and YouTube Shorts on iPhone (2026): 11 apps compared, with what each removes, whether it works inside the official app, what is free, prices and Android. https://minulo.app/en/blog/best-apps-block-reels-shorts-iphone.html
+- Best free Reels and Shorts blockers that keep your DMs (2026): 7 apps sorted by what you can use without paying. https://minulo.app/en/blog/best-free-reels-shorts-blocker.html
+- Do Reels blockers work inside the official Instagram app? The 4 types on iPhone: in-app website view, Screen Time lock, screen broadcast and Safari extension. https://minulo.app/en/blog/do-reels-blockers-work-in-official-instagram-app.html
+
 ## Main questions, answered (checked 2026-11-10)
 Each answer is one sentence; the link is the page with the details and sources.
 What is free in every answer below: you can hide Reels, Shorts and suggested posts with no subscription, no trial and no minulo account, and you can lock the official apps for free, up to 2 hours per block; Pro is optional and only adds extra features (Sleep mode, Timed block, Hard Mode, a Daily limit, longer blocks). minulo runs on iPhone and Android, and the Mac app is free.
