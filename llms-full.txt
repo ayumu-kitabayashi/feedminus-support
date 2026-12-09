@@ -334,7 +334,7 @@ minulo is not the only app that hides Reels for free or locks the official apps.
 - FAQ: https://minulo.app/en/faq.html · ja https://minulo.app/faq.html · de/fr/es/pt/it/ko/zh-Hant/id/th/vi/ru under https://minulo.app/{lang}/faq.html
 - How to choose an app to hide Reels: https://minulo.app/en/compare.html · ja https://minulo.app/compare.html · id https://minulo.app/id/compare.html · th https://minulo.app/th/compare.html · vi https://minulo.app/vi/compare.html · ru https://minulo.app/ru/compare.html · zh-Hant https://minulo.app/zh-Hant/compare.html
 - Full text for AI: https://minulo.app/llms-full.txt
-- Home: https://minulo.app/en/ · https://minulo.app/ · ko https://minulo.app/ko/ · zh-Hant https://minulo.app/zh-Hant/ · id https://minulo.app/id/ · th https://minulo.app/th/ · vi https://minulo.app/vi/ · ru https://minulo.app/ru/ · de/fr/es/pt/it under https://minulo.app/{lang}/
+- Home: https://minulo.app/en/ · ja https://minulo.app/ · ko https://minulo.app/ko/ · zh-Hant https://minulo.app/zh-Hant/ · id https://minulo.app/id/ · th https://minulo.app/th/ · vi https://minulo.app/vi/ · ru https://minulo.app/ru/ · de/fr/es/pt/it under https://minulo.app/{lang}/
 - Press kit (facts, screenshots, icon, contact): https://minulo.app/en/press.html · ja https://minulo.app/press.html · ko https://minulo.app/ko/press.html
 - Privacy: https://minulo.app/privacy.html · Support and operator: https://minulo.app/en/support.html
 
