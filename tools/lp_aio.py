@@ -73,7 +73,7 @@ def fix(lang, cfg):
             app,
             {'@type': 'Organization', '@id': SITE + '#org', 'name': 'ReliefNote' if lang != 'ja' else 'リリーフノート',
              'alternateName': 'リリーフノート' if lang != 'ja' else 'ReliefNote', 'url': SITE, 'logo': SITE + 'icon-180.png',
-             'email': 'workflowai.japan@gmail.com', 'founder': {'@type': 'Person', 'name': 'Ayumu Kitabayashi' if lang != 'ja' else '北林 歩'}},
+             'email': 'feedminus47@gmail.com', 'founder': {'@type': 'Person', 'name': 'Ayumu Kitabayashi' if lang != 'ja' else '北林 歩'}},
             {'@type': 'WebSite', '@id': SITE + '#website', 'name': 'minulo', 'url': SITE, 'inLanguage': app.get('inLanguage', lang),
              'publisher': {'@id': SITE + '#org'}},
             {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': app.get('inLanguage', lang),
@@ -111,12 +111,12 @@ def support_operator():
                          '  <p>代表：北林 歩</p>\n'
                          '  <p>所在地：北海道</p>\n'
                          '  <p>提供しているアプリ：minulo（iPhone・Mac・Chrome）</p>\n'
-                         '  <p>連絡先：<a href="mailto:workflowai.japan@gmail.com">workflowai.japan@gmail.com</a></p>\n</div>\n\n', '<h2>連絡先</h2>'),
+                         '  <p>連絡先：<a href="mailto:feedminus47@gmail.com">feedminus47@gmail.com</a></p>\n</div>\n\n', '<h2>連絡先</h2>'),
         'en/support.html': ('<h2 id="operator">About us</h2>\n<div class="box">\n'
                             '  <p>minulo is made by ReliefNote, a sole proprietorship founded in July 2025 in Hokkaido, Japan.</p>\n'
                             '  <p>Founder: Ayumu Kitabayashi</p>\n'
                             '  <p>Apps: minulo (iPhone, Mac, Chrome)</p>\n'
-                            '  <p>Contact: <a href="mailto:workflowai.japan@gmail.com">workflowai.japan@gmail.com</a></p>\n</div>\n\n', None),
+                            '  <p>Contact: <a href="mailto:feedminus47@gmail.com">feedminus47@gmail.com</a></p>\n</div>\n\n', None),
     }
     for f, (blk, anchor) in blocks.items():
         p = ROOT / f

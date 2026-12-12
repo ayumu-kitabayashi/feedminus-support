@@ -324,6 +324,18 @@
         var pos=a.getAttribute('data-pos')||'', sx=pos?'-'+pos:'';
         if(sx&&old&&old.slice(-sx.length)===sx) old=old.slice(0,-sx.length);
         var ct=(slug(src.replace(/\.(com|io|dev|jp|net|org|co\.kr|me|app)$/,''))+'_'+(old||page)).slice(0,40-sx.length)+sx;
+        /* 12/12（meta-ads-plan-1226 §3-2）：Meta 広告の ref（meta-<札>-<4桁>、試しは metatest-<4桁>）は ct を1つにまとめる。
+           ASC はキャンペーンごとに初めての DL が5人未満だと数を出さないため。素材は PostHog の src・ref_tag、場所は where・pos に残る */
+        var mm=/^meta-[a-z0-9]{1,4}-(\d{4})$/.exec(src), mq=/^metatest-(\d{4})$/.exec(src);
+        if(mm) ct='meta-'+mm[1]; else if(mq) ct='metatest-'+mq[1];
+        /* 12/12（payer-landings-1206 §6-1・P1212ct）：ct は頁ごとに1つ＝<src 14字まで>_<言語>-<頁>（40字まで・場所で割らない）。
+           前は src_<html の ct>-<場所> を40字で切っていたので、1頁が top・sticky・nav・pill・intl などに割れ、ASC の5件の閾値の下に落ちていた。
+           場所は PostHog の site_store_click の where・pos に今までどおり残る。日本語の頁（言語のフォルダの外）は ja- を付ける。Meta の ref（上）は meta-<4桁> のまま */
+        if(!mm&&!mq){
+          var pp=location.pathname.replace(/\/index\.html$/,'/').replace(/\.html$/,'').replace(/\/$/,'/top'), pid=slug(pp)||'top';
+          if(!/^\/(de|en|es|fr|id|it|ja|ko|pt|ru|th|vi|zh-hant)(\/|$)/i.test(pp)) pid='ja-'+pid;
+          ct=(slug(src.replace(/\.(com|io|dev|jp|net|org|co\.kr|me|app)$/,'')).slice(0,14).replace(/[-.]+$/,'')+'_'+pid).slice(0,40).replace(/[-._]+$/,'');
+        }
         u.searchParams.set('pt','129109285'); u.searchParams.set('ct',ct); u.searchParams.set('mt','8');
         a.href=u.toString();
         a.addEventListener('click',function(){ send('site_store_click',{ct:ct,where:(old||'')+sx,pos:pos,device:device}); });
