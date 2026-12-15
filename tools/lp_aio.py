@@ -110,12 +110,12 @@ def support_operator():
                          '  <p>屋号：リリーフノート（個人事業、2025年7月開業）</p>\n'
                          '  <p>代表：北林 歩</p>\n'
                          '  <p>所在地：北海道</p>\n'
-                         '  <p>提供しているアプリ：minulo（iPhone・Mac・Chrome）</p>\n'
+                         '  <p>提供しているアプリ：minulo（iPhone・Android・Mac）</p>\n'
                          '  <p>連絡先：<a href="mailto:feedminus47@gmail.com">feedminus47@gmail.com</a></p>\n</div>\n\n', '<h2>連絡先</h2>'),
         'en/support.html': ('<h2 id="operator">About us</h2>\n<div class="box">\n'
                             '  <p>minulo is made by ReliefNote, a sole proprietorship founded in July 2025 in Hokkaido, Japan.</p>\n'
                             '  <p>Founder: Ayumu Kitabayashi</p>\n'
-                            '  <p>Apps: minulo (iPhone, Mac, Chrome)</p>\n'
+                            '  <p>Apps: minulo (iPhone, Android, Mac)</p>\n'
                             '  <p>Contact: <a href="mailto:feedminus47@gmail.com">feedminus47@gmail.com</a></p>\n</div>\n\n', None),
     }
     for f, (blk, anchor) in blocks.items():

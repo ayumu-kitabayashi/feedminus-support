@@ -35,7 +35,7 @@
    ],
    [
     "無料で使えますか？ Proでは何が増えますか？",
-    "リール、ショート動画、おすすめ投稿の非表示と、公式アプリのブロックは無料です。無料のブロックは1回2時間までで、明けたら何度でも入れ直せます。minulo Pro では、寝る時間と起きる時間を決めると朝までブロックしているアプリが開かず、minulo の中の SNS も閉じる「スリープモード」、仕事の曜日と時間を決めるとその間は選んだアプリが開かない「ワークモード」、解除に手間をかけるハードモード、SNS を使える時間を1日ごとに決める「1日の上限」（使い切ったら朝5時を過ぎるとまた開けます）、自分で解除するまで続くブロックが使えます。料金は月額1,200円または年額4,800円です。年額プランは、はじめての方なら7日間無料で試せます。"
+    "リール、ショート動画、おすすめ投稿の非表示と、公式アプリのブロックは無料です。無料のブロックは1回2時間までで、明けたら何度でも入れ直せます。minulo Pro では、寝る時間と起きる時間を決めると朝までブロックしているアプリが開かず、minulo の中の SNS も閉じる「スリープモード」、曜日と時刻を決めるとその間は選んだアプリが開かない「時間指定」、解除に手間をかけるハードモード、SNS を使える時間を1日ごとに決める「1日の上限」（使い切ったら朝5時を過ぎるとまた開けます）、自分で解除するまで続くブロックが使えます。料金は月額1,200円または年額4,800円です。年額プランは、はじめての方なら7日間無料で試せます。"
    ],
    [
     "仕事でSNSに投稿する必要があっても使えますか？",
@@ -47,7 +47,7 @@
    ],
    [
     "どの言語で使えますか？ Androidでも使えますか？",
-    "minulo は iPhone 向けのアプリで、日本語、英語、ドイツ語、フランス語、スペイン語、ポルトガル語、イタリア語で使えます。言語は、アプリの「プロフィール」→「設定」→「言語」で選べます。Android 版は今のところありません。"
+    "minulo は iPhone 向けのアプリで、日本語、英語、ドイツ語、フランス語、スペイン語、ポルトガル語、イタリア語で使えます。言語は、アプリの「プロフィール」→「設定」→「言語」で選べます。Android 版も、2026年11月23日から Google Play で入れられます。"
    ],
    [
     "SocialLiteとminuloは何が違いますか？",
@@ -99,7 +99,7 @@
    ],
    [
     "Is minulo free? What does Pro add?",
-    "Hiding Reels, Shorts and suggested posts, and blocking the official apps, are free. A free block lasts up to 2 hours, and you can start another one whenever it ends. minulo Pro adds Sleep mode (set bed and wake times; until morning your blocked apps stay shut and social media inside minulo closes too), Work mode (set workdays and hours), Hard Mode, which makes turning blocking off take effort, a Daily limit for social media (once it is used up, it opens again after 5 a.m.), and blocks that last until you turn them off. Prices are shown in the App Store in your local currency. Pro is a monthly or yearly subscription, and everyone can try all of it free for their first 7 days."
+    "Hiding Reels, Shorts and suggested posts, and blocking the official apps, are free. A free block lasts up to 2 hours, and you can start another one whenever it ends. minulo Pro adds Sleep mode (set bed and wake times; until morning your blocked apps stay shut and social media inside minulo closes too), Timed block (set the days and times), Hard Mode, which makes turning blocking off take effort, a Daily limit for social media (once it is used up, it opens again after 5 a.m.), and blocks that last until you turn them off. Prices are shown in the App Store in your local currency. Pro is a monthly or yearly subscription, and everyone can try all of it free for their first 7 days."
    ],
    [
     "Can I use minulo if I post to social media for work?",
@@ -111,7 +111,7 @@
    ],
    [
     "Which languages does minulo support? Is there an Android version?",
-    "minulo is an iPhone app available in English, Japanese, German, French, Spanish, Portuguese and Italian. You can choose a language in Profile > Settings > Language. There is no Android version at the moment."
+    "minulo is an iPhone app available in English, Japanese, German, French, Spanish, Portuguese and Italian. You can choose a language in Profile > Settings > Language. minulo is also on Android: the Android version has been on Google Play since November 23, 2026."
    ],
    [
     "How is minulo different from SocialLite?",
@@ -163,7 +163,7 @@
    ],
    [
     "Ist minulo kostenlos? Was bietet Pro?",
-    "Das Ausblenden von Reels, Shorts und vorgeschlagenen Beiträgen sowie das Blockieren der offiziellen Apps sind kostenlos. Eine kostenlose Blockierung dauert bis zu 2 Stunden, danach kannst du jederzeit eine neue starten. minulo Pro bietet den Schlafmodus (von der Schlafenszeit bis zum Aufstehen bleiben deine gesperrten Apps zu, auch Social Media in minulo), den Modus „Arbeitszeit“ (an deinen Arbeitstagen bleiben die Apps deiner Wahl während der Arbeitszeit gesperrt), den Hardmodus, der das Ausschalten mühsam macht, ein Tageslimit für Social Media (danach erst nach 5 Uhr wieder offen) und Blockierungen, die an bleiben, bis du sie ausschaltest. Die Preise zeigt der App Store in deiner Währung an. Pro ist ein Monats- oder Jahresabo, und in den ersten 7 Tagen ist alles daraus kostenlos."
+    "Das Ausblenden von Reels, Shorts und vorgeschlagenen Beiträgen sowie das Blockieren der offiziellen Apps sind kostenlos. Eine kostenlose Blockierung dauert bis zu 2 Stunden, danach kannst du jederzeit eine neue starten. minulo Pro bietet den Schlafmodus (von der Schlafenszeit bis zum Aufstehen bleiben deine gesperrten Apps zu, auch Social Media in minulo), den Modus „Zeitfenster“ (früher „Arbeitszeit“; an den Tagen und zu den Uhrzeiten, die du festlegst, bleiben deine gesperrten Apps zu, auch Social Media in minulo), den Hardmodus, der das Ausschalten mühsam macht, ein Tageslimit für Social Media (danach erst nach 5 Uhr wieder offen) und Blockierungen, die aktiv bleiben, bis du sie ausschaltest. Die Preise zeigt der App Store in deiner Währung an. Pro ist ein Monats- oder Jahresabo, und in den ersten 7 Tagen ist alles daraus kostenlos."
    ],
    [
     "Kann ich minulo nutzen, wenn ich beruflich posten muss?",
@@ -175,7 +175,7 @@
    ],
    [
     "In welchen Sprachen gibt es minulo? Gibt es eine Android-Version?",
-    "minulo ist eine iPhone-App auf Deutsch, Englisch, Japanisch, Französisch, Spanisch, Portugiesisch und Italienisch. Die Sprache wählst du in der App unter Profil > Einstellungen > Sprache. Eine Android-Version gibt es derzeit nicht."
+    "minulo ist eine iPhone-App auf Deutsch, Englisch, Japanisch, Französisch, Spanisch, Portugiesisch und Italienisch. Die Sprache wählst du in der App unter Profil > Einstellungen > Sprache. Die Android-Version gibt es seit dem 23. November 2026 bei Google Play."
    ],
    [
     "Was ist der Unterschied zwischen minulo und SocialLite?",
@@ -197,7 +197,7 @@
   "badge": "appstore-fr-fr",
   "home": "Accueil",
   "title": "minulo – Questions fréquentes",
-  "lede": "minulo est une app iPhone qui garde vos réseaux sociaux utilisables tout en masquant les Reels, les Shorts et les publications suggérées. Voici les réponses aux questions les plus fréquentes.",
+  "lede": "minulo est une app iPhone et Android qui masque les Reels d’Instagram, les Shorts de YouTube et les publications suggérées. Vos messages continuent de fonctionner. Voici les réponses aux questions les plus fréquentes.",
   "badgeAlt": "Télécharger dans l'App Store",
   "updated": "Mis à jour le 27 septembre 2026",
   "qa": [
@@ -227,11 +227,11 @@
    ],
    [
     "minulo est-il gratuit ? Qu'apporte Pro ?",
-    "Masquer les Reels, les Shorts et les publications suggérées, et bloquer les apps officielles, est gratuit. Un blocage gratuit dure jusqu'à 2 heures, et vous pouvez en relancer un dès qu'il se termine. minulo Pro ajoute le Mode sommeil (du coucher au réveil, vos apps bloquées restent fermées, et les réseaux dans minulo aussi), les Heures de travail (les jours et les heures de travail que vous choisissez), le Mode strict, qui rend la désactivation plus longue, une Limite quotidienne pour les réseaux (une fois le temps écoulé, ils rouvrent après 5 h) et des blocages qui restent actifs jusqu'à ce que vous les coupiez. Les prix s'affichent dans l'App Store dans votre devise. Pro est un abonnement mensuel ou annuel, et tout Pro est gratuit vos 7 premiers jours."
+    "Masquer les Reels, les Shorts et les publications suggérées, et bloquer les apps officielles, est gratuit. Un blocage gratuit dure jusqu'à 2 heures, et vous pouvez en relancer un dès qu'il se termine. minulo Pro ajoute le Mode sommeil (du coucher au réveil, vos apps bloquées restent fermées, et les réseaux dans minulo aussi), la Plage horaire (les jours et les heures que vous choisissez), le Mode strict, qui rend la désactivation plus longue, une Limite quotidienne pour les réseaux (une fois le temps écoulé, ils rouvrent après 5 h) et des blocages qui restent actifs jusqu'à ce que vous les coupiez. Pro existe aussi sur Android, au même prix sur Google Play aux États-Unis et en France. Sur l’App Store américain, Pro coûte 39,99 $ US par an ou 9,99 $ US par mois, et en France 35,99 € par an ou 8,99 € par mois. Dans les autres pays, l’App Store affiche le prix dans votre devise. Pro est un abonnement mensuel ou annuel, et tout Pro est gratuit vos 7 premiers jours."
    ],
    [
     "Puis-je utiliser minulo si je publie pour mon travail ?",
-    "Oui. Publier des photos, commenter et répondre aux DM fonctionnent dans minulo. Publier des stories, les messages vocaux et les appels ne sont pas disponibles, car les versions web de ces services ne les proposent pas, mais « Faire une pause » ouvre l'app officielle pendant les minutes que vous choisissez."
+    "Oui. Publier des photos, commenter et répondre aux DM fonctionnent dans minulo. La publication de stories, les messages vocaux et les appels ne sont pas disponibles dans minulo, mais « Faire une pause » ouvre l'app officielle pendant les minutes que vous choisissez."
    ],
    [
     "FeedMinus et minulo sont-ils la même app ?",
@@ -239,7 +239,7 @@
    ],
    [
     "En quelles langues minulo est-il disponible ? Existe-t-il une version Android ?",
-    "minulo est une app iPhone disponible en français, anglais, japonais, allemand, espagnol, portugais et italien. Vous choisissez la langue dans l'app, dans Profil > Réglages > Langue. Il n'existe pas de version Android pour le moment."
+    "minulo est une app iPhone disponible en français, anglais, japonais, allemand, espagnol, portugais et italien. Vous choisissez la langue dans l'app, dans Profil > Réglages > Langue. La version Android est sur Google Play depuis le 23 novembre 2026."
    ],
    [
     "Quelle est la différence entre minulo et SocialLite ?",
@@ -261,17 +261,17 @@
   "badge": "appstore-es-es",
   "home": "Inicio",
   "title": "minulo – Preguntas frecuentes",
-  "lede": "minulo es una app para iPhone que mantiene tus redes sociales funcionando y oculta solo los Reels, los Shorts y las publicaciones sugeridas. Aquí respondemos las preguntas más frecuentes.",
+  "lede": "minulo es una app para iPhone y Android que mantiene tus redes sociales funcionando y oculta solo los Reels, los Shorts y las publicaciones sugeridas. Aquí respondemos las preguntas más frecuentes.",
   "badgeAlt": "Descargar en el App Store",
   "updated": "Actualizado el 27 de septiembre de 2026",
   "qa": [
    [
     "¿Puedo ocultar solo los Reels de Instagram y seguir usando los DMs?",
-    "Sí. Cuando abres Instagram dentro de minulo, las pestañas de Reels y Explorar y las publicaciones sugeridas no se muestran. Tus DMs, las publicaciones de tus amigos, las tuyas y los perfiles siguen funcionando. Eliges qué ocultar elemento por elemento, y ocultar es gratis."
+    "Sí. Cuando abres Instagram dentro de minulo, las pestañas de Reels y Explorar y las publicaciones sugeridas no se muestran. Tus DMs, las publicaciones de tus amigos, las tuyas y los perfiles siguen funcionando. Eliges qué ocultar elemento por elemento, y puedes ocultar sin pagar nada."
    ],
    [
     "¿Puedo ocultar solo los Shorts de YouTube?",
-    "Sí. Cuando abres YouTube dentro de minulo, la sección de Shorts de la página de inicio y la pestaña Shorts no se muestran. La búsqueda, tus suscripciones y los videos de duración normal siguen disponibles. Ocultar los Shorts es gratis."
+    "Sí. Cuando abres YouTube dentro de minulo, la sección de Shorts de la página de inicio y la pestaña Shorts no se muestran. La búsqueda, tus suscripciones y los videos de duración normal siguen disponibles. Puedes ocultar gratis los Shorts."
    ],
    [
     "¿Qué pasa con las apps oficiales de Instagram y TikTok?",
@@ -287,15 +287,15 @@
    ],
    [
     "¿Qué pasa con los Reels que me mandan mis amigos por DM?",
-    "Cuando abres un Reel o un Short que te mandaron por DM, minulo te detiene antes del flujo interminable de videos verticales. Si de verdad quieres verlo, toca «Abrir 5 min» para verlo durante cinco minutos. Pasados cinco minutos, el bloqueo vuelve a activarse solo."
+    "Sí. En el iPhone, un Reel que te mandan por DM en Instagram se abre al momento, solo se reproduce ese Reel y el feed de Reels sigue oculto."
    ],
    [
     "¿minulo es gratis? ¿Qué añade Pro?",
-    "Ocultar Reels, Shorts y publicaciones sugeridas, y bloquear las apps oficiales, es gratis. Un bloqueo gratis dura hasta 2 horas, y puedes empezar otro en cuanto termine. minulo Pro añade el Modo sueño (eliges a qué hora te acuestas y a qué hora te levantas; hasta la mañana no se abren las apps que bloqueas, y las redes dentro de minulo también se cierran), el modo Horario de trabajo (eliges tus días y tu horario de trabajo, y las apps que marques se bloquean durante ese tiempo), el Modo estricto, que hace que desactivar el bloqueo cueste más, un Límite diario para las redes (cuando se agota, se abren de nuevo después de las 5 a. m.) y bloqueos que siguen activos hasta que los desactives. Los precios aparecen en el App Store en tu moneda. Pro es una suscripción mensual o anual, y todas sus funciones son gratis durante tus primeros 7 días."
+    "Puedes ocultar Reels, Shorts y publicaciones sugeridas, y bloquear las apps oficiales, gratis. Un bloqueo gratis dura hasta 2 horas, y puedes empezar otro en cuanto termine. minulo Pro añade el Modo sueño (eliges a qué hora te acuestas y a qué hora te levantas; hasta la mañana no se abren las apps que bloqueas, y las redes dentro de minulo también se cierran), el Bloqueo por horario (antes Horario de trabajo: eliges los días y una franja horaria, y durante ese tiempo todo queda bloqueado, también las redes dentro de minulo, igual que en el Modo sueño), el Modo estricto, que hace que desactivar el bloqueo cueste más, un Límite diario para las redes (cuando se agota, se abren de nuevo después de las 5 a. m.) y bloqueos que siguen activos hasta que los desactives. Pro también está en Android, y en EE. UU. cuesta lo mismo en Google Play. En el App Store de EE. UU., Pro cuesta 39,99 US$ al año o 9,99 US$ al mes. Los precios aparecen en el App Store en tu moneda. Pro es una suscripción mensual o anual, y todas sus funciones son gratis durante tus primeros 7 días."
    ],
    [
     "¿Puedo usar minulo si publico en redes por trabajo?",
-    "Sí. Publicar fotos, comentar y responder DMs funciona dentro de minulo. Publicar historias, los mensajes de voz y las llamadas no están disponibles porque las versiones web de estos servicios no los tienen, pero «Tomar una pausa» abre la app oficial durante los minutos que elijas."
+    "Sí. Publicar fotos, comentar y responder DMs funciona dentro de minulo. Publicar historias, los mensajes de voz y las llamadas no están disponibles dentro de minulo, pero «Hacer una pausa» abre la app oficial durante los minutos que elijas."
    ],
    [
     "¿FeedMinus y minulo son la misma app?",
@@ -303,11 +303,11 @@
    ],
    [
     "¿En qué idiomas está minulo? ¿Hay versión para Android?",
-    "minulo es una app para iPhone disponible en español, inglés, japonés, alemán, francés, portugués e italiano. Eliges el idioma en la app, en Perfil > Ajustes > Idioma. Por ahora no hay versión para Android."
+    "minulo es una app para iPhone disponible en español, inglés, japonés, alemán, francés, portugués e italiano. Eliges el idioma en la app, en Perfil > Ajustes > Idioma. La versión para Android está en Google Play desde el 23 de noviembre de 2026."
    ],
    [
     "¿En qué se diferencia minulo de SocialLite?",
-    "Las dos ocultan los Reels y los Shorts, te dejan usar los DMs y pueden bloquear las apps oficiales con Tiempo de uso del iPhone y llevarte a su propia vista. SocialLite tiene muchas más valoraciones (15.412 en EE. UU. a 26 de octubre de 2026). minulo también admite TikTok, Threads, Pinterest y LinkedIn, que la página de SocialLite en el App Store no menciona, y tiene una app para Mac que también funciona en Chrome. Ocultar los Reels, los Shorts y las publicaciones sugeridas en minulo es gratis. minulo salió en septiembre de 2026 y todavía es nuevo."
+    "Las dos ocultan los Reels y los Shorts, te dejan usar los DMs y pueden bloquear las apps oficiales con Tiempo de uso del iPhone y llevarte a su propia vista. SocialLite tiene muchas más valoraciones (15.412 en EE. UU. a 26 de octubre de 2026). minulo también admite TikTok, Threads, Pinterest y LinkedIn, que la página de SocialLite en el App Store no menciona, y tiene una app para Mac que también funciona en Chrome. Puedes ocultar gratis los Reels, los Shorts y las publicaciones sugeridas en minulo. minulo salió en septiembre de 2026 y todavía es nuevo."
    ],
    [
     "YouTube ya deja poner el límite de Shorts en 0. ¿Todavía necesito minulo?",
@@ -325,7 +325,7 @@
   "badge": "appstore-pt-br",
   "home": "Início",
   "title": "minulo – Perguntas frequentes",
-  "lede": "O minulo é um app para iPhone que mantém suas redes sociais funcionando e oculta só os Reels, os Shorts e as publicações sugeridas. Aqui estão as respostas para as perguntas mais comuns.",
+  "lede": "O minulo é um app para iPhone e Android que mantém suas redes sociais funcionando e oculta só os Reels, os Shorts e as publicações sugeridas. Aqui estão as respostas para as perguntas mais comuns.",
   "badgeAlt": "Baixar na App Store",
   "updated": "Atualizado em 27 de setembro de 2026",
   "qa": [
@@ -355,7 +355,7 @@
    ],
    [
     "O minulo é grátis? O que o Pro adiciona?",
-    "Ocultar Reels, Shorts e publicações sugeridas, e bloquear os apps oficiais, é grátis. Um bloqueio grátis dura até 2 horas, e você pode começar outro assim que ele terminar. O minulo Pro adiciona o Modo sono (defina a hora de dormir e a de acordar; até de manhã os apps que você bloqueia não abrem, e as redes dentro do minulo também fecham), o modo Horário de trabalho (escolha seus dias e horários de trabalho, e os apps que você marcar ficam bloqueados nesse período), o Modo Rígido, que torna desativar o bloqueio mais trabalhoso, um Limite diário para as redes (quando acaba, elas abrem de novo depois das 5h) e bloqueios que continuam ligados até você desligar. Os preços aparecem na App Store na sua moeda. O Pro é uma assinatura mensal ou anual, e todos os recursos dele são grátis nos seus primeiros 7 dias."
+    "Ocultar Reels, Shorts e publicações sugeridas, e bloquear os apps oficiais, é grátis. Um bloqueio grátis dura até 2 horas, e você pode começar outro assim que ele terminar. O minulo Pro adiciona o Modo sono (defina a hora de dormir e a de acordar; até de manhã os apps que você bloqueia não abrem, e as redes dentro do minulo também fecham), o Bloqueio por horário (antigo Horário de trabalho: escolha os dias e o horário; nesse período, como no Modo sono, os apps que você bloqueia não abrem e as redes dentro do minulo também fecham), o Modo Rígido, que torna desativar o bloqueio mais trabalhoso, um Limite diário para as redes (quando acaba, elas abrem de novo depois das 5h) e bloqueios que continuam ligados até você desligar. Os preços aparecem na App Store na sua moeda. O Pro é uma assinatura mensal ou anual, e todos os recursos dele são grátis nos seus primeiros 7 dias."
    ],
    [
     "Posso usar o minulo se publico nas redes a trabalho?",
@@ -367,7 +367,7 @@
    ],
    [
     "Em quais idiomas o minulo está disponível? Existe versão para Android?",
-    "O minulo é um app para iPhone disponível em português, inglês, japonês, alemão, francês, espanhol e italiano. Você escolhe o idioma no app, em Perfil > Ajustes > Idioma. Por enquanto não há versão para Android."
+    "O minulo é um app para iPhone disponível em português, inglês, japonês, alemão, francês, espanhol e italiano. Você escolhe o idioma no app, em Perfil > Ajustes > Idioma. A versão para Android está no Google Play desde 23 de novembro de 2026."
    ],
    [
     "Qual é a diferença entre o minulo e o SocialLite?",
@@ -419,11 +419,11 @@
    ],
    [
     "minulo è gratis? Che cosa aggiunge Pro?",
-    "Nascondere Reels, Shorts e post suggeriti, e bloccare le app ufficiali, è gratis. Un blocco gratuito dura fino a 2 ore, e quando finisce puoi avviarne subito un altro. minulo Pro aggiunge la Modalità sonno (scegli l'ora in cui vai a dormire e quella della sveglia; fino al mattino le app che blocchi non si aprono, e anche i social dentro minulo si chiudono), l’Orario di lavoro (scegli i giorni e gli orari di lavoro; in quelle ore le app che scegli restano bloccate), la Modalità rigida, che rende più faticoso disattivare il blocco, un Limite giornaliero per i social (finito quello, si riaprono dopo le 5:00) e blocchi che restano attivi finché non li disattivi tu. I prezzi sono indicati su App Store nella tua valuta. Pro è un abbonamento mensile o annuale, ed è tutto gratis per i tuoi primi 7 giorni."
+    "Nascondere Reels, Shorts e post suggeriti, e bloccare le app ufficiali, è gratis. Un blocco gratuito dura fino a 2 ore, e quando finisce puoi avviarne subito un altro. minulo Pro aggiunge la Modalità sonno (scegli l'ora in cui vai a dormire e quella della sveglia; fino al mattino le app che blocchi non si aprono, e anche i social dentro minulo si chiudono), la Fascia oraria (scegli i giorni e una fascia di ore; in quelle ore le app che scegli restano bloccate, e come nella Modalità sonno anche i social dentro minulo si chiudono), la Modalità rigida, che rende più faticoso disattivare il blocco, un Limite giornaliero per i social (finito quello, si riaprono dopo le 5:00) e blocchi che restano attivi finché non li disattivi tu. I prezzi sono indicati su App Store nella tua valuta. Pro è un abbonamento mensile o annuale, ed è tutto gratis per i tuoi primi 7 giorni."
    ],
    [
     "Posso usare minulo se pubblico sui social per lavoro?",
-    "Sì. Pubblicare foto, commentare e rispondere ai DM funziona dentro minulo. Pubblicare storie, i messaggi vocali e le chiamate non sono disponibili perché le versioni web di questi servizi non li hanno, ma «Fai una pausa» apre l'app ufficiale per i minuti che scegli."
+    "Sì. Pubblicare foto, commentare e rispondere ai DM funziona dentro minulo. La pubblicazione delle storie, i messaggi vocali e le chiamate non sono disponibili perché le versioni web di questi servizi non li hanno, ma «Fai una pausa» apre l'app ufficiale per i minuti che scegli."
    ],
    [
     "FeedMinus e minulo sono la stessa app?",
@@ -431,7 +431,7 @@
    ],
    [
     "In quali lingue è disponibile minulo? Esiste una versione per Android?",
-    "minulo è un'app per iPhone disponibile in italiano, inglese, giapponese, tedesco, francese, spagnolo e portoghese. Scegli la lingua nell'app, in Profilo > Impostazioni > Lingua. Al momento non esiste una versione per Android."
+    "minulo è un'app per iPhone disponibile in italiano, inglese, giapponese, tedesco, francese, spagnolo e portoghese. Scegli la lingua nell'app, in Profilo > Impostazioni > Lingua. La versione per Android è disponibile su Google Play dal 23 novembre 2026."
    ],
    [
     "Che differenza c'è tra minulo e SocialLite?",

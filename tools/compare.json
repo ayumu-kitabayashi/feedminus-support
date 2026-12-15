@@ -120,12 +120,12 @@
   ],
   "qa": [
    [
-    "Was ist der Unterschied zwischen Reels ausblenden und die App blockieren?",
+    "Was ist der Unterschied zwischen dem Ausblenden von Reels und dem Blockieren der App?",
     "Apps, die nur einen Teil ausblenden, öffnen Social Media in einem eigenen Browser oder über eine Safari-Erweiterung und zeigen Reels, Shorts und vorgeschlagene Beiträge nicht an. DMs und Posten funktionieren weiter. Apps, die blockieren, nutzen die Bildschirmzeit, damit sich die offizielle App nicht öffnet; währenddessen gehen auch keine DMs."
    ],
    [
     "Kann die Bildschirmzeit des iPhones allein Reels ausblenden?",
-    "Die Bildschirmzeit des iPhones begrenzt die Nutzungszeit einer ganzen App. Nur den Reels-Tab in Instagram kann sie nicht stoppen. Wenn du Reels ausblenden und DMs behalten willst, brauchst du eine App, die nur einen Teil ausblendet."
+    "Die Bildschirmzeit des iPhones begrenzt die Nutzungszeit einer ganzen App. Den Reels-Tab allein kann sie in Instagram nicht sperren. Wenn du Reels ausblenden und DMs behalten willst, brauchst du eine App, die nur einen Teil ausblendet."
    ],
    [
     "Was passt, wenn ich Social Media beruflich nutze?",
@@ -245,7 +245,7 @@
   "cols": [
    "Forma",
    "O que faz",
-   "DMs e publicar",
+   "DMs e publicações",
    "Exemplos"
   ],
   "rows": [
@@ -265,7 +265,7 @@
   "qa": [
    [
     "Qual a diferença entre ocultar os Reels e bloquear o app?",
-    "Os apps que ocultam só uma parte abrem as redes sociais num navegador próprio ou numa extensão do Safari e não mostram Reels, Shorts nem publicações sugeridas. As DMs e publicar continuam funcionando. Os apps que bloqueiam usam o Tempo de Uso para impedir que o app oficial abra, então nesse período as DMs também ficam indisponíveis."
+    "Os apps que ocultam só uma parte abrem as redes sociais num navegador próprio ou numa extensão do Safari e não mostram Reels, Shorts nem publicações sugeridas. As DMs e as publicações continuam funcionando. Os apps que bloqueiam usam o Tempo de Uso para impedir que o app oficial abra, então nesse período as DMs também ficam indisponíveis."
    ],
    [
     "O Tempo de Uso do iPhone sozinho consegue ocultar os Reels?",
@@ -273,11 +273,11 @@
    ],
    [
     "Qual forma serve para quem usa as redes a trabalho?",
-    "Se você precisa das redes sociais para mensagens ou publicações do trabalho, um app que oculta só uma parte serve melhor. As DMs e publicar continuam funcionando, enquanto somem as partes que tomam tempo, como os Reels e as publicações sugeridas. Bloquear o app inteiro serve para horários em que você não precisa das redes."
+    "Se você precisa das redes sociais para mensagens ou publicações do trabalho, um app que oculta só uma parte serve melhor. As DMs e as publicações continuam funcionando, enquanto somem as partes que tomam tempo, como os Reels e as publicações sugeridas. Bloquear o app inteiro serve para horários em que você não precisa das redes."
    ],
    [
     "De que tipo é o minulo?",
-    "O minulo combina os dois. As redes sociais abrem dentro do minulo com só os Reels, os Shorts e as publicações sugeridas ocultos. Além disso, o minulo usa o Tempo de Uso para bloquear os apps oficiais e leva você ao minulo quando tenta abri-los. As duas funções são grátis."
+    "O minulo combina os dois. As redes sociais abrem dentro do minulo e só os Reels, os Shorts e as publicações sugeridas ficam ocultos. Além disso, o minulo usa o Tempo de Uso para bloquear os apps oficiais e leva você ao minulo quando você tenta abri-los. As duas funções são grátis."
    ],
    [
     "Qual a diferença entre o minulo e o SocialLite?",
@@ -313,7 +313,7 @@
   "qa": [
    [
     "Che differenza c'è tra nascondere i Reels e bloccare l'app?",
-    "Le app che nascondono solo una parte aprono i social in un browser interno o con un'estensione di Safari e non mostrano Reels, Shorts e post suggeriti. I DM e la pubblicazione continuano a funzionare. Le app che bloccano usano Tempo di utilizzo per impedire l'apertura dell'app ufficiale, quindi nel frattempo anche i DM non sono disponibili."
+    "Le app che nascondono solo una parte aprono i social in un browser interno o con un'estensione di Safari e non mostrano Reels, Shorts e post suggeriti. I DM e la pubblicazione continuano a funzionare. Le app che bloccano usano Tempo di utilizzo per impedire l'apertura dell'app ufficiale, quindi nel frattempo nemmeno i DM sono disponibili."
    ],
    [
     "Tempo di utilizzo dell'iPhone basta per nascondere i Reels?",
@@ -325,7 +325,7 @@
    ],
    [
     "Di che tipo è minulo?",
-    "minulo combina i due. I social si aprono dentro minulo con solo Reels, Shorts e post suggeriti nascosti. In più minulo usa Tempo di utilizzo per bloccare le app ufficiali e ti porta in minulo quando provi ad aprirle. Entrambe le funzioni sono gratis."
+    "minulo combina i due approcci. I social si aprono dentro minulo e vengono nascosti solo Reels, Shorts e post suggeriti. In più minulo usa Tempo di utilizzo per bloccare le app ufficiali e ti porta in minulo quando provi ad aprirle. Entrambe le funzioni sono gratis."
    ],
    [
     "Che differenza c'è tra minulo e SocialLite?",

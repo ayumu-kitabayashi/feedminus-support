@@ -56,7 +56,7 @@ def page(lang):
     title = t['title']; lede = t['lede']
     alts = '\n'.join(f'<link rel="alternate" hreflang="{l}" href="{F.SITE}{F.DATA[l]["dir"]}{PATH}">' for l in LANGS)
     alts += f'\n<link rel="alternate" hreflang="x-default" href="{F.SITE}en/{PATH}">'
-    items = [{'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'MobileApplication', 'name': a['name'], 'operatingSystem': 'iOS',
+    items = [{'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'MobileApplication', 'name': a['name'], 'operatingSystem': 'iOS, Android' if a['name'] == 'minulo' else 'iOS',
               'applicationCategory': 'UtilitiesApplication', 'url': f'https://apps.apple.com/{d["store"]}/app/id{a["id"]}'}}
              for i, a in enumerate(D['apps'])]
     ld = [

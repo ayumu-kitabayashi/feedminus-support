@@ -71,9 +71,9 @@ def page(lang: str) -> str:
     ld_app = {
         '@context': 'https://schema.org', '@type': 'MobileApplication',
         'name': 'minulo', 'alternateName': 'FeedMinus',
-        'operatingSystem': 'iOS', 'applicationCategory': 'UtilitiesApplication',
+        'operatingSystem': 'iOS, Android', 'applicationCategory': 'UtilitiesApplication',
         'description': d['lede'], 'inLanguage': INLANG[lang],
-        'url': SITE + d['dir'], 'installUrl': store,
+        'url': SITE + d['dir'], 'installUrl': [store, 'https://play.google.com/store/apps/details?id=app.feedminus'],
         'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'JPY' if lang == 'ja' else 'USD'},
     }
     ld_faq = {

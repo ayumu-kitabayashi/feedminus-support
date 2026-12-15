@@ -201,7 +201,7 @@ minulo is not the only app that hides Reels for free or locks the official apps.
 - People who rely on push notifications: while minulo blocks an official app with Screen Time on iPhone, that app's notifications don't arrive, and minulo doesn't pass them on. On Android, minulo shows its screen when you open an app you picked to block, but that app's notifications still arrive. Pro users can turn on DM notifications (beta, iPhone only) so Instagram DM notifications still arrive while Instagram is blocked, except during Sleep, during a Timed block, and after your daily limit. SocialLite offers push notifications for Instagram and Snapchat.
 
 ## Added in version 1.0.19 (on the App Store since 2026-11-11)
-- Instagram: Reels tab and Explore tab are separate switches in Instagram's settings inside minulo. With Explore hidden, the magnifier still opens search for people and accounts, but search results for words and hashtags don't show.
+- Instagram: Reels tab and Explore tab are separate switches in Instagram's settings inside minulo. With Explore hidden, the magnifying glass still opens search for people and accounts, but search results for words and hashtags don't show.
 - DM notifications (Pro, beta, iPhone only): Profile tab > DM notifications. While Instagram is blocked, minulo lifts the block on the official Instagram app only so its DM notifications can arrive; if you open Instagram from a notification, the block comes back after you've used it for 1 minute. During Sleep, during a Timed block, and after your daily limit, the block stays on and no notifications arrive. Other blocked apps still get no notifications, and minulo doesn't pass them on.
 - Dark mode: Profile tab > Appearance (Light, Dark or Automatic).
 - Pro is a monthly or yearly subscription; in most countries the yearly plan has a 7-day free trial. You can hide Reels, Shorts and suggested posts and block the official apps for free (up to 2 hours per block).
@@ -439,7 +439,7 @@ If you only use YouTube in its app and are happy to stop yourself when the limit
 Opal blocks whole apps, so while Instagram is blocked, its DMs are blocked too. minulo hides only Reels, Shorts and suggested posts, so DMs and friends' posts keep working. Both use iPhone Screen Time to lock apps, but minulo's block screen has an Open in minulo button that opens Instagram without Reels, instead of a closed door.
 
 ## How hard is minulo to turn off?
-On iPhone, that depends on Hard Mode, which is part of minulo Pro. With Hard Mode on, turning blocking off takes four steps: choose a reason, answer some mental arithmetic, tap the numbers 1 to 25 in order, and press and hold for 60 seconds. Then you wait 15 minutes, and the block stays on while you wait. In Hard Mode you get up to 3 breaks a day, 5 minutes each, and none during Sleep mode or a Timed block. Without Hard Mode, you can take a break of 5 minutes, 15 minutes or 1 hour as often as you like, so a block on the free plan is easier to step out of. You can still delete minulo, and a Screen Time passcode you know yourself is easy to undo. Opal's pricing page describes its Hard Mode as "No way out. You can't turn Opal off." Freedom's Locked Mode lets you end a session early once in 7 days (both checked 2026-11-29). minulo keeps DMs working while Reels and Shorts are hidden, so you don't have to end a block to reply.
+On iPhone, that depends on Hard Mode, which is part of minulo Pro. With Hard Mode on, turning blocking off takes four steps: choose a reason, do some mental math, tap the numbers 1 to 25 in order, and press and hold for 60 seconds. Then you wait 15 minutes, and the block stays on while you wait. In Hard Mode you get up to 3 breaks a day, 5 minutes each, and none during Sleep mode or a Timed block. Without Hard Mode, you can take a break of 5 minutes, 15 minutes or 1 hour as often as you like, so a block on the free plan is easier to step out of. You can still delete minulo, and a Screen Time passcode you know yourself is easy to undo. Opal's pricing page describes its Hard Mode as "No way out. You can't turn Opal off." Freedom's Locked Mode lets you end a session early once in 7 days (both checked 2026-11-29). minulo keeps DMs working while Reels and Shorts are hidden, so you don't have to end a block to reply.
 
 # How to choose an app to hide Reels (en)
 
@@ -976,7 +976,7 @@ This page is written by the developer of minulo, so keep that in mind. Scroll Le
 - What it can hide | Per its App Store page: Instagram Reels, home feed and Explore; YouTube Shorts, recommendations and comments; Reddit Home and Popular | Reels, Shorts, Explore and suggested posts
 - DMs | Its App Store page says Instagram DMs, story replies, search and commenting on your own posts still work | Kept. Every tab but DMs for Instagram and TikTok (free)
 - The official apps | You keep using them; Reels and Shorts are blocked inside them while the Blocker is on. Its website says you can stop the broadcast from Control Center | Can lock them with Screen Time; the block screen has an Open in minulo button. On iPhone, while an app is locked, its notifications don't arrive (Pro users can turn on DM notifications, a beta feature on iPhone, so Instagram DM notifications still arrive, except during Sleep, during a Timed block, and after your daily limit)
-- Other features | App blocking sessions; per its release notes, an Accountability PIN that lets someone else lock settings and turning the Blocker off, App Lock, and keeping Instagram on the Following feed | Sleep mode, Timed block, Hard Mode, a Daily limit and blocks longer than 2 hours (Pro)
+- Other features | App blocking sessions; per its release notes, an Accountability PIN that lets someone else lock settings and the option to turn the Blocker off, App Lock, and keeping Instagram on the Following feed | Sleep mode, Timed block, Hard Mode, a Daily limit and blocks longer than 2 hours (Pro)
 - Platforms | iPhone (iOS 17.6 or later). Android isn't mentioned on its App Store page or website | iPhone (iOS 16.4 or later) and Android, plus a Mac app for Safari and Chrome
 - App languages | English only | 13, including Japanese and Korean
 - US App Store ratings | 25, average 4.5 (on the App Store since March 2025) | 1, average 4.0 (launched September 2026)
@@ -1107,8 +1107,7 @@ This page is written by Ayumu Kitabayashi, the developer of minulo, so keep that
 ## Pick LoomWeb if
 
 - you want X’s “For You” feed or Grok gone, or a friends-only Facebook feed;
-- you also use an Android phone;
-- you want a cheaper Pro plan, or a one-time lifetime purchase;
+- you want a cheaper Pro plan, or a one-time lifetime purchase (both apps are on Android);
 - you want time limits, widgets and Shortcuts icons in the same app, or prefer an app with more US ratings (35, average 4.8).
 
 ## Pick minulo if
@@ -1119,7 +1118,7 @@ This page is written by Ayumu Kitabayashi, the developer of minulo, so keep that
 - you want the app in Japanese, Korean or another language besides English, or want the same thing on a Mac.
 
 ## What is the difference between LoomWeb and minulo?
-Both open social media in their own app and hide Reels, Shorts and recommended feeds, and both keep DMs. LoomWeb covers Instagram, YouTube, X and Facebook, has a cheaper Pro plan with a lifetime option, and has more US ratings. minulo covers 10 networks including TikTok, Threads and Reddit, lets you use every hiding feature for free, can lock the official apps with Screen Time, and has a Mac version and a 13-language app.
+Both open social media in their own app and hide Reels, Shorts and recommended feeds, and both keep DMs. LoomWeb covers Instagram, YouTube, X and Facebook, has a cheaper Pro plan with a lifetime option, and has more US ratings. Both are on iPhone and Android. minulo covers 10 networks including TikTok, Threads and Reddit, lets you use every hiding feature for free, can lock the official apps with Screen Time, and has a Mac version and a 13-language app.
 
 ## How much does LoomWeb cost?
 LoomWeb is free to download, and the free plan includes your first Weave on all supported sites. On the US App Store (checked 2026-10-27), Pro is $2.99 a month, $19.99 a year or $49.99 for life; in Japan it is ¥500, ¥3,000 or ¥8,000. For comparison, minulo’s Pro is $9.99 a month or $39.99 a year in the US, and you can hide Reels, Shorts and suggested posts for free in minulo.
@@ -1224,7 +1223,7 @@ A: Schedule Downtime in Settings > Screen Time (Screen Time Schedule on iOS 27),
 Q: Does Sleep Focus block Instagram or TikTok?
 A: No. Sleep Focus filters notifications and calls and can switch to a different Home Screen page, but it doesn't stop apps from opening. To stop apps, use Screen Time Downtime with Block at Downtime, or lock them with an app such as minulo.
 
-Q: How do I make Downtime so I can't ignore it?
+Q: How do I set up Downtime so I can't ignore it?
 A: Set a Screen Time passcode and turn on Block at Downtime in Settings > Screen Time > Downtime. Blocked apps then appear dimmed with an hourglass and can't be opened. Also check Always Allowed, since apps listed there stay open.
 
 Q: Can I block Instagram at night but still get DMs?
@@ -1251,7 +1250,7 @@ Q: Can Screen Time block only Explore on Instagram?
 A: No. Screen Time limits or blocks the whole Instagram app. It has no option for one tab inside the app, and blocking Instagram this way blocks your DMs too.
 
 Q: How do I hide Explore but keep my DMs?
-A: Use an app that opens Instagram with Explore hidden. In minulo, turn on Explore tab in the Instagram settings (since version 1.0.19 it is separate from Reels tab, and the magnifier still opens search for people and accounts, though not results for words and hashtags). It is free, it stays on until you turn it off, and DMs, posts from people you follow and search keep working.
+A: Use an app that opens Instagram with Explore hidden. In minulo, turn on Explore tab in the Instagram settings (since version 1.0.19 it is separate from Reels tab, and the magnifying glass still opens search for people and accounts, though not results for words and hashtags). It is free, it stays on until you turn it off, and DMs, posts from people you follow and search keep working.
 
 
 ## Instagram Following feed only (en, checked 2026-10-23)
@@ -1718,7 +1717,7 @@ Source: https://minulo.app/en/turn-off-pinterest-videos.html · ja https://minul
 Pinterest's help says video Pins appear in your home feed and search results and start playing once half of the Pin is on screen. You can turn off autoplay: in the app with the switch Autoplay videos on cellular data under Social permissions, and on a computer with Autoplay videos on desktop. The app switch is named for cellular data, and the help says nothing about Wi-Fi. We could not find a setting in Pinterest's help that removes video Pins from your feed. minulo can hide video Pins and the home feed while keeping your saved Pins and messages, for free.
 
 Q: How do I turn off autoplay videos on Pinterest?
-A: In the Pinterest app, tap your profile picture at the bottom right, tap the settings (nut) icon at the top right, tap Social permissions and switch off Autoplay videos on cellular data. On a computer, open Settings, then Social permissions, switch off Autoplay videos on desktop and click Save.
+A: In the Pinterest app, tap your profile picture at the bottom right, tap the settings (gear) icon at the top right, tap Social permissions and switch off Autoplay videos on cellular data. On a computer, open Settings, then Social permissions, switch off Autoplay videos on desktop and click Save.
 
 Q: Why do Pinterest videos still play on Wi-Fi?
 A: The app switch in Pinterest's help is named Autoplay videos on cellular data, and the help page says nothing about Wi-Fi. We could not confirm from Pinterest's help that videos stop playing on their own over Wi-Fi. Pinterest says video Pins play once 50% of the Pin is in view.
@@ -1820,7 +1819,7 @@ A: Yes, with minulo on iPhone. Turn on Every tab but DMs for Instagram and only 
 ## How to Stop Scrolling at Work: iPhone Settings That Help (en, checked 2026-10-24)
 Source: https://minulo.app/en/stop-scrolling-at-work.html · ja https://minulo.app/stop-scrolling-at-work.html · ko https://minulo.app/ko/stop-scrolling-at-work.html · es https://minulo.app/es/stop-scrolling-at-work.html · pt-BR https://minulo.app/pt/stop-scrolling-at-work.html · de https://minulo.app/de/stop-scrolling-at-work.html · fr https://minulo.app/fr/stop-scrolling-at-work.html · th https://minulo.app/th/stop-scrolling-at-work.html
 
-Scrolling at work usually starts in a small gap: a file is loading, a meeting hasn't started, a task feels hard. The phone is on the desk, so you pick it up. What helps is making the feed harder to reach during work hours without cutting yourself off from messages. On iPhone, a Work Focus can keep social apps quiet and switch to a Home Screen page without them, and a Screen Time limit can stop those apps opening. If you need Instagram for work, hide only Reels, Explore and suggested posts instead.
+Scrolling at work usually starts in a small gap: a file is loading, a meeting hasn't started, a task feels hard. The phone is on the desk, so you pick it up. What helps is making the feed harder to reach during work hours without cutting yourself off from messages. On iPhone, a Work Focus can keep social apps quiet and switch to a Home Screen page without them, and a Screen Time limit can stop those apps from opening. If you need Instagram for work, hide only Reels, Explore and suggested posts instead.
 
 Q: How do I stop scrolling on my phone at work?
 A: Make the feed harder to reach during work hours. Turn on a Work Focus that keeps social apps quiet and shows a Home Screen page without them, set a Screen Time limit for those apps, and keep the phone out of reach. If you need Instagram for work, hide Reels and Explore instead of blocking the whole app.
@@ -1955,7 +1954,7 @@ A: On iPhone, minulo locks the official YouTube app with Screen Time, and tappin
 ## Instagram DMs on a Computer, or Without Opening the App (en, checked 2026-10-26)
 Source: https://minulo.app/en/instagram-dms-on-computer.html · ja https://minulo.app/instagram-dms-on-computer.html · ko https://minulo.app/ko/instagram-dms-on-computer.html · es https://minulo.app/es/instagram-dms-on-computer.html · pt https://minulo.app/pt/instagram-dms-on-computer.html · de https://minulo.app/de/instagram-dms-on-computer.html · fr https://minulo.app/fr/instagram-dms-on-computer.html · it https://minulo.app/it/instagram-dms-on-computer.html · id https://minulo.app/id/instagram-dms-on-computer.html · th https://minulo.app/th/instagram-dms-on-computer.html · vi https://minulo.app/vi/instagram-dms-on-computer.html · ru https://minulo.app/ru/instagram-dms-on-computer.html · zh-Hant https://minulo.app/zh-Hant/instagram-dms-on-computer.html
 
-minulo opens Instagram on iPhone with only your DMs and the notifications tab left, using its free Every tab but DMs setting, so you can read and reply without the feed or Reels. On a computer, instagram.com in a browser has DMs too: About Instagram describes clicking Messages on the left, then Compose. The website also has the Reels and Explore tabs, so a browser alone doesn't make Instagram DMs only. To glance at a DM on iPhone without opening the app, set notification previews to Always, though whether the message text shows is up to Instagram.
+minulo opens Instagram on iPhone with only your DMs and the notifications tab left, using its free Every tab but DMs setting, so you can read and reply without the feed or Reels. On a computer, instagram.com in a browser has DMs too: About Instagram describes clicking Messages on the left, then Compose. The website also has the Reels and Explore tabs, so a browser alone doesn't make Instagram DMs-only. To glance at a DM on iPhone without opening the app, set notification previews to Always, though whether the message text shows is up to Instagram.
 
 Q: Can I use Instagram only for DMs without the app?
 A: Yes: minulo opens Instagram with only DMs and the notifications tab left, free with its Every tab but DMs setting, though only inside minulo on iPhone. On a computer, instagram.com has DMs too, but the Reels and Explore tabs are still there.
@@ -1964,7 +1963,7 @@ Q: Can you use Instagram DMs on a computer?
 A: Yes. Open instagram.com in a browser, log in and click Messages on the left. About Instagram describes Compose, choosing people, Chat and Send. We couldn't confirm in Instagram Help which message features the computer website has.
 
 Q: Does instagram.com on a computer have Reels?
-A: Yes. The website has the Reels and Explore tabs too, so moving to a computer doesn't make Instagram DMs only.
+A: Yes. The website has the Reels and Explore tabs too, so moving to a computer doesn't make Instagram DMs-only.
 
 Q: Can I read Instagram DMs without opening the app?
 A: On iPhone, go to Settings, Notifications, Instagram, and set Show Previews to Always. Apple says not all apps support previews, and we couldn't confirm what Instagram's DM alerts show. Tapping the alert opens the chat in the app.
@@ -1973,7 +1972,7 @@ Q: Can I hide Reels on instagram.com on a computer?
 A: Yes, with minulo's Mac app: it hides the Reels and Explore tabs and the stories tray on instagram.com in Safari and Chrome, and the Messages link keeps working, so you can use the website mostly for DMs. The feed of accounts you follow stays. We checked this in Chrome in September 2026.
 
 Q: Is there a minulo for Mac?
-A: Yes. minulo runs on iPhone, Android and Mac, and the Mac app works in Safari and Chrome. Its privacy policy says the Mac app reads only the address of the page you have open and sends ways into a feed or short videos to a place you choose. On instagram.com, the Mac app hides the Reels and Explore tabs and the stories tray, and the Messages link stays (checked in Chrome in September 2026).
+A: Yes. minulo runs on iPhone, Android and Mac, and the Mac app works in Safari and Chrome. Its privacy policy says the Mac app reads only the address of the page you have open and redirects feed and short-video pages to a page you choose. On instagram.com, the Mac app hides the Reels and Explore tabs and the stories tray, and the Messages link stays (checked in Chrome in September 2026).
 
 Q: Will I still get DM notifications if I use minulo?
 A: Yes, from the official Instagram app, as long as minulo isn't locking it. On iPhone, while minulo locks the official app, its notifications don't arrive, and minulo doesn't pass them on. Pro users can turn on DM notifications (beta, iPhone only) so Instagram DM notifications still arrive while Instagram is blocked, except during Sleep, during a Timed block, and after your daily limit.

@@ -25,13 +25,13 @@
     "it": "Instagram, YouTube, TikTok, X, Threads, Facebook, Pinterest, Reddit, LinkedIn, Snapchat (10)"
    },
    "free": {
-    "en": "Hiding is free. Pro adds Sleep mode, Work mode, Hard Mode and a Daily limit.",
+    "en": "Hiding is free. Pro adds Sleep mode, Timed block (formerly Work mode), Hard Mode and a Daily limit.",
     "ja": "消す機能は無料。予定・ハードモード・複数のリストは Pro。",
     "de": "Das Ausblenden ist kostenlos. Pro bietet zusätzlich Zeitpläne, den Hardmodus und mehrere Sperrlisten.",
-    "fr": "Le masquage est gratuit. Pro ajoute le Mode sommeil, les Heures de travail, le mode strict et une Limite quotidienne.",
-    "es": "Ocultar es gratis. Pro añade Modo sueño, Horario de trabajo, Modo estricto y un Límite diario.",
+    "fr": "Le masquage est gratuit. Pro ajoute le Mode sommeil, la Plage horaire, le mode strict et une Limite quotidienne.",
+    "es": "Ocultar es gratis. Pro añade Modo sueño, Bloqueo por horario, Modo estricto y un Límite diario.",
     "pt": "Esconder é grátis. O Pro adiciona Modo sono, modo de bloqueio e um Limite diário.",
-    "it": "Nascondere è gratis. Pro aggiunge Modalità sonno, Orario di lavoro, modalità blocco e un Limite giornaliero."
+    "it": "Nascondere è gratis. Pro aggiunge Modalità sonno, Fascia oraria (ex Orario di lavoro), modalità blocco e un Limite giornaliero."
    },
    "dms": {
     "en": "Yes",
@@ -407,12 +407,12 @@
    "id": 6760568406,
    "how": {
     "en": "Opens supported networks in its own controlled browser and blocks Reels, Shorts and feeds; also blocks chosen iPhone apps with Screen Time.",
-    "ja": "対応するSNSを自前の制御されたブラウザで開き、リール・ショート・フィードを止める。スクリーンタイムで選んだ iPhone のアプリも止める。",
+    "ja": "対応するSNSを独自に制御するブラウザで開き、リール・ショート・フィードを止める。スクリーンタイムで選んだ iPhone のアプリも止める。",
     "de": "Öffnet unterstützte Netzwerke im eigenen kontrollierten Browser und blockiert Reels, Shorts und Feeds; sperrt mit der Bildschirmzeit auch ausgewählte iPhone-Apps.",
     "fr": "Ouvre les réseaux pris en charge dans son propre navigateur contrôlé et bloque Reels, Shorts et fils ; bloque aussi des apps iPhone choisies avec Temps d’écran.",
     "es": "Abre las redes compatibles en su propio navegador controlado y bloquea Reels, Shorts y feeds; también bloquea apps del iPhone elegidas con Tiempo de uso.",
     "pt": "Abre as redes compatíveis no próprio navegador controlado e bloqueia Reels, Shorts e feeds; também bloqueia apps do iPhone escolhidos com o Tempo de Uso.",
-    "it": "Apre i social supportati nel proprio browser controllato e blocca Reels, Shorts e feed; blocca anche app dell’iPhone scelte con Tempo di utilizzo."
+    "it": "Apre i social supportati nel proprio browser integrato e blocca Reels, Shorts e feed; blocca anche app dell’iPhone scelte con Tempo di utilizzo."
    },
    "nets": {
     "en": "Instagram, YouTube, X, Facebook, LinkedIn and others",
@@ -479,7 +479,7 @@
     "de": "Die Sperre und der Feed „Gefolgt“ sind kostenlos; Pro (2,99 $ pro Woche, 5,99 $ im Monat oder 44,99 $ im Jahr, USA) bietet Stories- und Feed-Sperre, „DMs Only“ und mehr.",
     "fr": "Le blocage et le fil des comptes suivis sont gratuits ; Pro (2,99 $ par semaine, 5,99 $ par mois ou 44,99 $ par an aux États-Unis) ajoute le blocage des stories et du fil, « DMs Only » et plus.",
     "es": "El bloqueo y el feed de Siguiendo son gratis; Pro (2,99 $ a la semana, 5,99 $ al mes o 44,99 $ al año en EE. UU.) añade bloqueo de historias y del feed, «DMs Only» y más.",
-    "pt": "Bloquear e o feed de quem você segue são grátis; o Pro (US$ 2,99/semana, US$ 5,99/mês ou US$ 44,99/ano nos EUA) adiciona bloqueio de stories e do feed, «só DMs» e mais.",
+    "pt": "O bloqueio e o feed de quem você segue são grátis; o Pro (US$ 2,99/semana, US$ 5,99/mês ou US$ 44,99/ano nos EUA) adiciona bloqueio de stories e do feed, «só DMs» e mais.",
     "it": "Il blocco e il feed Seguiti sono gratuiti; Pro (2,99 $ a settimana, 5,99 $ al mese o 44,99 $ all'anno negli USA) aggiunge il blocco di storie e feed, «DMs Only» e altro."
    },
    "dms": {
@@ -529,7 +529,7 @@
     "de": "Kostenlos zum Herunterladen; Pro blendet Werbung, Vorschläge und Stories aus und bietet mehrere Konten.",
     "fr": "Téléchargement gratuit ; Pro masque pubs, suggestions et stories et gère plusieurs comptes.",
     "es": "Descarga gratuita; Pro oculta anuncios, sugerencias e historias y permite varias cuentas.",
-    "pt": "Download grátis; o Pro esconde anúncios, sugestões e stories e permite várias contas.",
+    "pt": "Download grátis, e você também pode esconder de graça o feed inicial ou os stories; o Pro esconde anúncios e sugestões e permite várias contas (em 2026-12-01).",
     "it": "Download gratuito; Pro nasconde pubblicità, suggerimenti e storie e consente più account."
    },
    "dms": {
@@ -547,7 +547,7 @@
     "de": "Sitzungstimer, Tageskontingent, Schlafmodus",
     "fr": "Minuteur de session, quota quotidien, mode sommeil",
     "es": "Temporizador de sesión, cupo diario, modo sueño",
-    "pt": "Timer de sessão, cota diária, modo sono",
+    "pt": "Meta diária, Strict mode, modo sono (Pro)",
     "it": "Timer di sessione, quota giornaliera, modalità notte"
    },
    "ratings": 0
@@ -643,7 +643,7 @@
    },
    "also": {
     "en": "Shield for the official app",
-    "ja": "公式アプリを止める盾",
+    "ja": "公式アプリを止める機能",
     "de": "Sperre für die offizielle App",
     "fr": "Bouclier pour l’app officielle",
     "es": "Escudo para la app oficial",
@@ -694,7 +694,7 @@
    "also": {
     "en": "Can shield the Instagram app; two short passes a day",
     "ja": "公式の Instagram を止められる。1日2回の短い解除",
-    "de": "Kann die Instagram-App sperren; zwei kurze Pässe pro Tag",
+    "de": "Kann die Instagram-App sperren; zwei kurze Freigaben pro Tag",
     "fr": "Peut bloquer l’app Instagram ; deux courtes pauses par jour",
     "es": "Puede bloquear la app de Instagram; dos pases cortos al día",
     "pt": "Pode bloquear o app do Instagram; duas liberações curtas por dia",
@@ -707,7 +707,7 @@
    "id": 6764140763,
    "how": {
     "en": "A Safari extension that hides Shorts, Reels and X’s Explore; in the YouTube and Instagram apps it can detect Shorts or Reels through screen recording and block the app.",
-    "ja": "Safari の拡張機能で、ショート・リール・X の発見を隠す。YouTube と Instagram のアプリでは、画面の収録でショートやリールを見つけてアプリを止める。",
+    "ja": "Safari の拡張機能で、ショート・リール・X の発見を隠す。YouTube と Instagram のアプリでは、画面収録でショートやリールを見つけてアプリを止める。",
     "de": "Eine Safari-Erweiterung, die Shorts, Reels und „Entdecken“ auf X ausblendet; in den Apps von YouTube und Instagram erkennt sie Shorts oder Reels per Bildschirmaufnahme und sperrt die App.",
     "fr": "Une extension Safari qui masque Shorts, Reels et Explorer sur X ; dans les apps YouTube et Instagram, elle détecte Shorts ou Reels par enregistrement d’écran et bloque l’app.",
     "es": "Una extensión de Safari que oculta Shorts, Reels y Explorar de X; en las apps de YouTube e Instagram detecta Shorts o Reels con la grabación de pantalla y bloquea la app.",
@@ -744,7 +744,7 @@
    "also": {
     "en": "Restrictions lock for 24 hours",
     "ja": "制限を24時間外せない",
-    "de": "Sperren lassen sich 24 Stunden nicht lösen",
+    "de": "Sperren lassen sich 24 Stunden lang nicht aufheben",
     "fr": "Restrictions verrouillées 24 heures",
     "es": "Las restricciones quedan bloqueadas 24 horas",
     "pt": "Restrições travadas por 24 horas",
@@ -828,7 +828,7 @@
     ],
     [
      "Which option is completely free?",
-     "Nope says it is fully free, with no subscriptions or in-app purchases, and covers Instagram and YouTube in Safari. In minulo, hiding Reels, Shorts and suggested posts is free on all 10 networks; only Sleep mode, Work mode, Hard Mode and a Daily limit are paid."
+     "Nope says it is fully free, with no subscriptions or in-app purchases, and covers Instagram and YouTube in Safari. In minulo, hiding Reels, Shorts and suggested posts is free on all 10 networks; only Sleep mode, Timed block, Hard Mode and a Daily limit are paid."
     ],
     [
      "What is a good SocialLite alternative?",
@@ -945,10 +945,10 @@
     ],
     [
      "Quelle option est entièrement gratuite ?",
-     "Nope se dit entièrement gratuit, sans abonnement ni achats intégrés, et couvre Instagram et YouTube dans Safari. Dans minulo, masquer les Reels, les Shorts et les publications suggérées est gratuit sur les 10 réseaux ; seuls le Mode sommeil, les Heures de travail, le mode strict et la Limite quotidienne sont payants."
+     "Nope se dit entièrement gratuit, sans abonnement ni achats intégrés, et couvre Instagram et YouTube dans Safari. Dans minulo, masquer les Reels, les Shorts et les publications suggérées est gratuit sur les 10 réseaux ; seuls le Mode sommeil, la Plage horaire, le mode strict et la Limite quotidienne sont payants."
     ],
     [
-     "Quelle bonne alternative à SocialLite ?",
+     "Quelle alternative à SocialLite choisir ?",
      "SocialLite a de loin le plus de notes (15 412 aux États-Unis). Si vous cherchez une autre application qui garde les messages privés et masque les vidéos courtes, UNDOOMED et minulo couvrent le plus de réseaux. minulo prend aussi en charge TikTok, Threads, Pinterest et LinkedIn et a une app Mac qui marche aussi dans Chrome, mais il est récent et n'a qu'une note aux États-Unis pour l'instant."
     ],
     [
@@ -984,7 +984,7 @@
     ],
     [
      "¿Qué opción es completamente gratis?",
-     "Nope dice que es totalmente gratis, sin suscripciones ni compras dentro de la app, y cubre Instagram y YouTube en Safari. En minulo, ocultar los Reels, los Shorts y las publicaciones sugeridas es gratis en las 10 redes; solo el Modo sueño, el modo Horario de trabajo, el Modo estricto y el Límite diario son de pago."
+     "Nope dice que es totalmente gratis, sin suscripciones ni compras dentro de la app, y cubre Instagram y YouTube en Safari. En minulo, ocultar los Reels, los Shorts y las publicaciones sugeridas es gratis en las 10 redes; solo el Modo sueño, el Bloqueo por horario, el Modo estricto y el Límite diario son de pago."
     ],
     [
      "¿Cuál es una buena alternativa a SocialLite?",
@@ -1023,7 +1023,7 @@
     ],
     [
      "Qual opção é totalmente grátis?",
-     "O Nope diz que é totalmente grátis, sem assinaturas nem compras no app, e cobre Instagram e YouTube no Safari. No minulo, esconder Reels, Shorts e posts sugeridos é grátis nas 10 redes; só Modo sono, modo de bloqueio e Limite diário são pagos."
+     "O Nope diz que é totalmente grátis, sem assinaturas nem compras no app, e cobre Instagram e YouTube no Safari. No minulo, você pode esconder de graça Reels, Shorts e posts sugeridos nas 10 redes; só Modo sono, modo de bloqueio e Limite diário são pagos."
     ],
     [
      "Qual é uma boa alternativa ao SocialLite?",
@@ -1062,7 +1062,7 @@
     ],
     [
      "Quale opzione è completamente gratuita?",
-     "Nope dichiara di essere completamente gratuita, senza abbonamenti né acquisti in-app, e copre Instagram e YouTube in Safari. In minulo nascondere Reels, Shorts e post suggeriti è gratis su tutti e 10 i social; a pagamento ci sono solo la Modalità sonno, l’Orario di lavoro, la modalità blocco e il Limite giornaliero."
+     "Nope dichiara di essere completamente gratuita, senza abbonamenti né acquisti in-app, e copre Instagram e YouTube in Safari. In minulo nascondere Reels, Shorts e post suggeriti è gratis su tutti e 10 i social; a pagamento ci sono solo la Modalità sonno, la Fascia oraria, la modalità blocco e il Limite giornaliero."
     ],
     [
      "Qual è una buona alternativa a SocialLite?",

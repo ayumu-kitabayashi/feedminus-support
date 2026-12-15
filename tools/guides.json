@@ -152,7 +152,7 @@
   },
   "de": {
    "title": "YouTube Shorts auf dem iPhone blockieren und normale Videos behalten (alle Methoden, 2026)",
-   "lede": "Es gibt zwei Wege: das Shorts-Feed-Limit von YouTube auf 0 setzen, das Erwachsene wegklicken können, oder YouTube in minulo öffnen, wo Shorts kostenlos ausgeblendet sind und normale Videos bleiben. Für den eingebauten Weg (auf dem englischen Bildschirm „Shorts feed limit“) in der YouTube-App unter Mein YouTube → Einstellungen → Zeitmanagement das Limit auf 0 setzen (englisch: You → Settings → Time management → Shorts feed limit). Erwachsene können das Limit allerdings wegklicken, und Shorts erscheinen weiterhin unter Abos und in geteilten Links. Wenn du eine Sperre willst, die sich nicht einfach wegtippen lässt, kann minulo auch die offizielle YouTube-App mit Bildschirmzeit sperren (kostenlos bis zu 2 Stunden pro Sperre).",
+   "lede": "Es gibt zwei Wege: das Shorts-Feed-Limit von YouTube auf 0 setzen, das Erwachsene wegklicken können, oder YouTube in minulo öffnen, wo Shorts kostenlos ausgeblendet sind und normale Videos bleiben. Für den eingebauten Weg (auf dem englischen Bildschirm „Shorts feed limit“) in der YouTube-App unter Mein YouTube → Einstellungen → Zeitmanagement das Limit auf 0 setzen (auf dem englischen Bildschirm: You → Settings → Time management → Shorts feed limit). Erwachsene können das Limit allerdings wegklicken, und Shorts erscheinen weiterhin unter Abos und in geteilten Links. Wenn du eine Sperre willst, die sich nicht einfach wegtippen lässt, kann minulo auch die offizielle YouTube-App mit Bildschirmzeit sperren (kostenlos bis zu 2 Stunden pro Sperre).",
    "cols": [
     "Methode",
     "Was sie bewirkt",
@@ -426,7 +426,7 @@
     [
      "<b>Tempo di utilizzo dell'iPhone</b>",
      "I limiti app possono limitare o bloccare l'intera app YouTube.",
-     "Non può colpire solo gli Shorts. Bloccare solo l'indirizzo /shorts in Safari non è documentato da Apple."
+     "Non può agire solo sugli Shorts. Bloccare solo l'indirizzo /shorts in Safari non è documentato da Apple."
     ],
     [
      "<b>App che nascondono gli Shorts</b> (minulo, UNDOOMED, Nope, LoomWeb e altre)",
@@ -760,7 +760,7 @@
    "title": "Как заблокировать YouTube Shorts на iPhone и оставить обычные видео (все способы, 2026)",
    "desc": "Блокировка YouTube Shorts на iPhone: лимит Shorts на 0 в YouTube или приложение вроде minulo, которое скрывает Shorts и блокирует официальное приложение.",
    "date": "2026-10-22",
-   "lede": "Есть два способа: поставить лимит ленты Shorts в YouTube на 0 (во взрослом аккаунте его можно закрыть) или открывать YouTube в minulo, где Shorts бесплатно скрыты, а обычные видео остаются. Для встроенного способа в приложении YouTube откройте «Вы» → «Настройки» → «Управление временем» → «Лимит ленты Shorts» и выберите 0. Во взрослом аккаунте это ограничение можно просто закрыть, а Shorts всё равно появляются в «Подписках» и в ссылках, которыми с вами делятся. Если нужен стоп, который не снимается одним касанием, minulo может ещё и заблокировать официальное приложение YouTube через «Экранное время» (бесплатно до 2 часов за одну блокировку).",
+   "lede": "Есть два способа: поставить лимит ленты Shorts в YouTube на 0 (во взрослом аккаунте экран лимита можно закрыть) или открывать YouTube в minulo, где Shorts бесплатно скрыты, а обычные видео остаются. Для встроенного способа в приложении YouTube откройте «Вы» → «Настройки» → «Управление временем» → «Лимит ленты Shorts» и выберите 0. Во взрослом аккаунте это ограничение можно просто закрыть, а Shorts всё равно появляются в «Подписках» и в ссылках, которыми с вами делятся. Если нужно, чтобы это нельзя было отключить одним касанием, minulo может ещё и заблокировать официальное приложение YouTube через «Экранное время» (бесплатно до 2 часов за одну блокировку).",
    "disclose": "Эту страницу написал разработчик minulo. Сведения о настройках YouTube и iPhone взяты из источников ниже и проверены {date}. Названия пунктов меню могут меняться с обновлениями приложений и iOS (в английском интерфейсе: You → Settings → Time management → Shorts feed limit).",
    "cols": [
     "Способ",
@@ -771,7 +771,7 @@
     [
      "<b>Лимит ленты Shorts на 0</b> (приложение YouTube)",
      "Останавливает ленту Shorts на главной и во вкладке Shorts, когда лимит исчерпан. С апреля 2026 года 0 минут может выбрать любой.",
-     "Взрослый может закрыть ограничение. Shorts в «Подписках» и по ссылкам остаются. Справка YouTube описывает шаги только для приложения YouTube. Пропадают ли Shorts из результатов поиска, неясно."
+     "Взрослый может закрыть экран лимита. Shorts в «Подписках» и по ссылкам остаются. Справка YouTube описывает шаги только для приложения YouTube. Пропадают ли Shorts из результатов поиска, неясно."
     ],
     [
      "<b>«Показывать меньше Shorts»</b> (⋮ на полке Shorts)",
@@ -802,7 +802,7 @@
    "qa": [
     [
      "Можно ли полностью отключить YouTube Shorts?",
-     "Во взрослом аккаунте — не полностью, по крайней мере в самом приложении YouTube. Но если открывать YouTube в minulo, Shorts бесплатно скрыты, а обычные видео смотреть можно. В приложении YouTube лимит ленты Shorts на 0 убирает ленту Shorts, когда лимит исчерпан, но взрослый может его закрыть, а Shorts всё равно появляются в «Подписках» и в ссылках, которые вам присылают."
+     "Во взрослом аккаунте — не полностью, по крайней мере в самом приложении YouTube. Но если открывать YouTube в minulo, Shorts бесплатно скрыты, а обычные видео смотреть можно. В приложении YouTube лимит ленты Shorts на 0 убирает ленту Shorts, когда лимит исчерпан, но взрослый может закрыть экран лимита, а Shorts всё равно появляются в «Подписках» и в ссылках, которые вам присылают."
     ],
     [
      "Работает ли лимит Shorts на youtube.com в Safari?",
@@ -1123,7 +1123,29 @@
    "more": "Comparatif des apps qui masquent les Reels",
    "moreHref": "alternatives.html",
    "faq": "Masquer les Reels avec minulo",
-   "faqHref": "hide/instagram.html"
+   "faqHref": "hide/instagram.html",
+   "src": [
+    [
+     "Meta (2022-03-23) : Following and Favorites feeds",
+     "https://about.fb.com/news/2022/03/two-new-ways-to-control-your-instagram-feed/"
+    ],
+    [
+     "Instagram Help: Set a daily time limit",
+     "https://help.instagram.com/2049425491975359/"
+    ],
+    [
+     "Instagram Help: Sleep mode",
+     "https://help.instagram.com/688407339404755/"
+    ],
+    [
+     "Meta (2024-09-17) : Instagram Teen Accounts",
+     "https://about.fb.com/news/2024/09/instagram-teen-accounts/"
+    ],
+    [
+     "Apple: Content & Privacy Restrictions on iPhone",
+     "https://support.apple.com/guide/iphone/iph3ff83f3b1/ios"
+    ]
+   ]
   },
   "es": {
    "title": "Cómo desactivar los Reels de Instagram en iPhone y seguir usando los mensajes (todos los métodos, 2026)",
@@ -1359,7 +1381,7 @@
       "<p>minulo membuka situs web resmi Instagram di dalam app dengan tab Reels, Reels di feed, dan Jelajahi disembunyikan. DM, postingan dari akun yang Anda ikuti, dan pencarian tetap berfungsi. Menyembunyikan Reels dan postingan yang disarankan itu gratis.</p>",
       "<p>minulo juga bisa memblokir app Instagram resmi dengan Durasi Layar iPhone, dan ini juga gratis: hingga 2 jam setiap kali, dan setelah habis Anda bisa memulainya lagi berapa kali pun. Blokir lebih dari 2 jam, jadwal, dan Mode Ketat ada di minulo Pro.</p>",
       "<p>Selama minulo memblokir app Instagram resmi, notifikasi dari app itu tidak masuk. DM tetap bisa dibaca di minulo. Memposting story, pesan suara, dan panggilan tidak bisa dilakukan di minulo.</p>",
-      "<p>minulo dirilis pada September 2026 dan ulasannya masih sedikit. Tidak ada versi Android.</p>"
+      "<p>minulo dirilis pada September 2026 dan ulasannya masih sedikit. minulo juga ada di Android.</p>"
      ]
     ]
    ],
@@ -1478,7 +1500,7 @@
       "<p>minulo เปิดเว็บไซต์ทางการของ Instagram ภายในแอป โดยซ่อนแท็บ Reels, Reels ในฟีด และสำรวจ ส่วน DM โพสต์จากบัญชีที่คุณติดตาม และการค้นหายังใช้ได้ การซ่อน Reels และโพสต์แนะนำใช้ได้ฟรี</p>",
       "<p>minulo ยังบล็อกแอป Instagram ทางการด้วยเวลาหน้าจอของ iPhone ได้ฟรีเช่นกัน ครั้งละไม่เกิน 2 ชั่วโมง และเมื่อหมดเวลาแล้วเริ่มใหม่ได้กี่ครั้งก็ได้ การบล็อกนานกว่า 2 ชั่วโมง การตั้งเวลา และโหมดเข้มงวด อยู่ใน minulo Pro</p>",
       "<p>ระหว่างที่ minulo บล็อกแอป Instagram ทางการ การแจ้งเตือนจากแอปนั้นจะไม่เข้ามา แต่ยังอ่าน DM ได้ใน minulo การโพสต์สตอรี่ ข้อความเสียง และการโทร ทำใน minulo ไม่ได้</p>",
-      "<p>minulo เปิดตัวในเดือนกันยายน 2026 จึงยังมีคะแนนรีวิวไม่มาก และไม่มีเวอร์ชัน Android</p>"
+      "<p>minulo เปิดตัวในเดือนกันยายน 2026 จึงยังมีคะแนนรีวิวไม่มาก</p>"
      ]
     ]
    ],
@@ -1597,7 +1619,7 @@
       "<p>minulo mở trang web chính thức của Instagram bên trong ứng dụng, ẩn thẻ Reels, Reels trong bảng tin và Khám phá. Tin nhắn, bài viết từ tài khoản bạn theo dõi và tìm kiếm vẫn dùng được. Việc ẩn Reels và bài viết gợi ý là miễn phí.</p>",
       "<p>minulo cũng có thể chặn ứng dụng Instagram chính thức bằng Thời gian sử dụng của iPhone, và việc này cũng miễn phí: tối đa 2 giờ mỗi lần, hết giờ thì bạn có thể bật lại bao nhiêu lần tùy ý. Chặn lâu hơn 2 giờ, lịch trình và Chế độ nghiêm ngặt có trong minulo Pro.</p>",
       "<p>Trong lúc minulo chặn ứng dụng Instagram chính thức, thông báo của ứng dụng đó sẽ không đến. Bạn vẫn đọc được tin nhắn trong minulo. Đăng tin (story), tin nhắn thoại và gọi điện thì không làm được trong minulo.</p>",
-      "<p>minulo ra mắt vào tháng 9 năm 2026 nên chưa có nhiều đánh giá. Không có phiên bản Android.</p>"
+      "<p>minulo ra mắt vào tháng 9 năm 2026 nên chưa có nhiều đánh giá. minulo cũng có trên Android, và ở đó thông báo của ứng dụng bị chặn vẫn đến.</p>"
      ]
     ]
    ],
@@ -1716,7 +1738,7 @@
       "<p>minulo открывает официальный сайт Instagram внутри приложения и скрывает вкладку Reels, Reels в ленте и «Интересное». Директ, публикации аккаунтов, на которые вы подписаны, и поиск продолжают работать. Скрывать Reels и рекомендуемые публикации можно бесплатно.</p>",
       "<p>minulo также может заблокировать официальное приложение Instagram через «Экранное время» iPhone, и это тоже бесплатно: до 2 часов за раз, а когда время выйдет, блокировку можно запускать снова сколько угодно раз. Блокировка дольше 2 часов, расписания и строгий режим доступны в minulo Pro.</p>",
       "<p>Пока minulo блокирует официальное приложение Instagram, уведомления от него не приходят. Сообщения в Директ можно читать в minulo. Публиковать истории, отправлять голосовые сообщения и звонить в minulo нельзя.</p>",
-      "<p>minulo вышел в сентябре 2026 года, и оценок пока мало. Версии для Android нет.</p>"
+      "<p>minulo вышел в сентябре 2026 года, и оценок пока мало. Версия для Android есть в Google Play с 23 ноября 2026 года.</p>"
      ]
     ]
    ],
@@ -1899,7 +1921,7 @@
     ],
     [
      "<b>one sec</b>（23,622件）",
-     "アプリを開く前に間を置く（深呼吸の画面など）。決めた時間で外に出すこともできる。",
+     "アプリを開く前に間を置く（深呼吸の画面など）。決めた時間がたつとアプリから出すこともできる。",
      "間のあとなら使える。ただしリールやフィードもそのまま。1つのアプリなら無料、それ以上は Pro。"
     ],
     [
@@ -1985,7 +2007,7 @@
     ],
     [
      "Ist eine Pausen-App wie one sec besser als Blockieren?",
-     "one sec sagt, dass es den Zugriff verzögert, statt zu blockieren, was es als psychologisch anders beschreibt, und gibt an, dass die App-Nutzung im Durchschnitt um 57% sinkt. Nach der Pause öffnet sich die ganze App, Reels eingeschlossen. minulo entfernt stattdessen Reels und Shorts, sodass das, was du öffnest, sie schon nicht mehr enthält."
+     "one sec sagt, dass es den Zugriff verzögert, statt zu blockieren, was es als psychologisch anders beschreibt, und gibt an, dass die App-Nutzung im Durchschnitt um 57 % sinkt. Nach der Pause öffnet sich die ganze App, Reels eingeschlossen. minulo entfernt stattdessen Reels und Shorts, sodass das, was du öffnest, sie schon nicht mehr enthält."
     ]
    ],
    "disclose": "Diese Seite wurde vom Entwickler von minulo geschrieben. Angaben zu anderen Apps stammen nur aus ihren App-Store-Beschreibungen und US-Bewertungen, Stand {date}.",
@@ -2011,7 +2033,7 @@
     ],
     [
      "<b>Brick</b> (55 407)",
-     "Un objet physique plus une app ; touchez-le pour bloquer les apps et sites choisis. Achat unique.",
+     "Un objet physique associé à une app ; touchez-le pour bloquer les apps et sites choisis. Achat unique.",
      "Non, pas dans une app bloquée. Le déblocage nécessite le Brick physique."
     ],
     [
@@ -2037,7 +2059,7 @@
    ],
    "qa": [
     [
-     "Quelle bonne alternative à Opal si j'ai encore besoin des DM Instagram ?",
+     "Quelle alternative à Opal choisir si j'ai encore besoin des DM Instagram ?",
      "Les apps qui ne masquent que les Reels et les Shorts laissent les DM fonctionner. minulo affiche Instagram et 9 autres services avec les Reels, les Shorts et les publications suggérées masqués, et peut verrouiller l'app officielle d'Instagram pour que vous ouvriez minulo à la place. Le masquage est gratuit."
     ],
     [
@@ -2062,23 +2084,23 @@
    "cols": [
     "App",
     "Cómo te limita",
-    "Mientras limita, ¿puedes usar los DMs?"
+    "¿Puedes usar los DMs con la app limitada?"
    ],
    "rows": [
     [
      "<b>Opal</b> (88.671 valoraciones en EE. UU.)",
      "Límites y bloqueo de las apps que elijas, con datos en tiempo real, clasificaciones y recompensas.",
-     "No, no dentro de una app bloqueada: se bloquea la app entera, mensajes incluidos."
+     "No, dentro de una app bloqueada no: se bloquea la app entera, mensajes incluidos."
     ],
     [
      "<b>Brick</b> (55.407)",
      "Un dispositivo físico más una app; lo tocas para bloquear las apps y webs elegidas. Pago único.",
-     "No, no dentro de una app bloqueada. Para desbloquear hace falta el Brick físico."
+     "No, dentro de una app bloqueada no. Para desbloquear hace falta el Brick físico."
     ],
     [
      "<b>Tiempo de uso del iPhone</b> (integrado)",
      "Límites de apps y tiempo de inactividad para apps enteras; límites de sitios web en Safari.",
-     "No, no dentro de una app limitada. No puede limitar solo los Reels."
+     "No, dentro de una app limitada no. No puede limitar solo los Reels."
     ],
     [
      "<b>one sec</b> (23.622)",
@@ -2129,17 +2151,17 @@
     [
      "<b>Opal</b> (88.671 avaliações nos EUA)",
      "Limites e bloqueio dos apps que você escolher, com dados em tempo real, rankings e recompensas.",
-     "Não, não dentro de um app bloqueado: o app inteiro fica bloqueado, mensagens incluídas."
+     "Não: o app inteiro fica bloqueado, mensagens incluídas."
     ],
     [
      "<b>Brick</b> (55.407)",
      "Um dispositivo físico mais um app; toque nele para bloquear os apps e sites escolhidos. Compra única.",
-     "Não, não dentro de um app bloqueado. Para desbloquear é preciso o Brick físico."
+     "Não: o app fica bloqueado. Para desbloquear é preciso o Brick físico."
     ],
     [
      "<b>Tempo de Uso do iPhone</b> (nativo)",
      "Limites de Apps e Tempo Inativo para apps inteiros; limites de sites no Safari.",
-     "Não, não dentro de um app limitado. Ele não consegue limitar só os Reels."
+     "Não: o app inteiro fica limitado. Ele não consegue limitar só os Reels."
     ],
     [
      "<b>one sec</b> (23.622)",
@@ -2171,7 +2193,7 @@
      "O one sec diz que atrasa o acesso em vez de bloquear, o que descreve como psicologicamente diferente, e informa que o uso dos apps cai 57% em média. Depois da pausa, o app inteiro abre, Reels incluídos. O minulo, em vez disso, remove Reels e Shorts, então o que você abre já vem sem eles."
     ]
    ],
-   "disclose": "Esta página é escrita pelo desenvolvedor do minulo. As informações sobre outros apps vêm apenas das descrições deles na App Store e das avaliações nos EUA em {date}.",
+   "disclose": "Esta página foi escrita pelo desenvolvedor do minulo. As informações sobre outros apps vêm apenas das descrições deles na App Store e das avaliações nos EUA em {date}.",
    "srcTitle": "Fontes",
    "more": "Comparação de apps que ocultam os Reels",
    "moreHref": "alternatives.html",
@@ -2225,7 +2247,7 @@
     ],
     [
      "Opal blocca i DM di Instagram?",
-     "Opal blocca le app che scegli, quindi finché Instagram è bloccato non puoi aprirlo affatto, e questo include i tuoi DM. La descrizione di Opal parla di limiti e blocco delle app; non descrive il nascondere parti di un'app."
+     "Opal blocca le app che scegli, quindi finché Instagram è bloccato non puoi aprirlo affatto, e questo include i tuoi DM. La descrizione di Opal parla di limiti e blocco delle app; non parla della possibilità di nascondere parti di un'app."
     ],
     [
      "Un'app di pausa come one sec è meglio del blocco?",
@@ -2312,7 +2334,7 @@
      "<b>minulo</b> (new, 1 US rating)",
      "Opens each network's official website inside the app and hides chosen parts. Can also lock the official apps with Screen Time and send you to minulo instead.",
      "Instagram, YouTube, TikTok, X, Threads, Facebook, Pinterest, Reddit, LinkedIn, Snapchat (10)",
-     "Hiding is free. Pro adds Sleep mode, Work mode, Hard Mode and a Daily limit."
+     "Hiding is free. Pro adds Sleep mode, Timed block, Hard Mode and a Daily limit."
     ],
     [
      "<b>UNDOOMED</b> (107 US ratings)",
@@ -2460,7 +2482,7 @@
      "<b>minulo</b> (nouvelle, 0 note aux États-Unis)",
      "Ouvre le site officiel de chaque réseau dans l'application et masque les éléments choisis. Peut aussi verrouiller les applications officielles avec Temps d'écran et vous rediriger vers minulo.",
      "Instagram, YouTube, TikTok, X, Threads, Facebook, Pinterest, Reddit, LinkedIn, Snapchat (10)",
-     "Le masquage est gratuit. Pro ajoute le Mode sommeil, les Heures de travail, le mode strict et une Limite quotidienne."
+     "Le masquage est gratuit. Pro ajoute le Mode sommeil, la Plage horaire, le mode strict et une Limite quotidienne."
     ],
     [
      "<b>UNDOOMED</b> (107 notes aux États-Unis)",
@@ -2709,7 +2731,7 @@
     ],
     [
      "How did minulo use these findings?",
-     "minulo hides suggested posts for free. You sign in on each service's official page, and minulo never holds your password. On the other hand, posting Stories, calls and voice messages do not work inside minulo either. When you need them, you can open the official app for a set number of minutes."
+     "minulo hides suggested posts for free. You sign in on each service's official page, and minulo never holds your password. That said, posting Stories, making calls and sending voice messages don't work inside minulo either. When you need them, you can open the official app for a set number of minutes."
     ]
    ],
    "disclose": "This page is written by the developer of minulo. SocialLite is the same kind of app as minulo, so it is a competitor. The reviews are public on the App Store. We collected the ones from February 1 to September 6 and from September 14 to 18, 2026 (reviews from September 7 to 13 are not included): 1,405 in total, 484 of them one to three stars. The per-category counts in the table come from the 1,355 reviews up to September 6 (466 of them one to three stars). Published {date}.",
@@ -2742,7 +2764,7 @@
      "Ce qui est masqué gratuitement"
     ],
     [
-     "<b>Accueil long, répété ou insistant</b>",
+     "<b>Écrans de bienvenue longs, répétés ou insistants</b>",
      "48 (10,3 %)",
      "×5,7",
      "Pouvoir commencer tout de suite"
@@ -2805,7 +2827,7 @@
     ],
     [
      "Que disaient les avis sur la version gratuite ?",
-     "Le point le plus fréquent : masquer les publications suggérées était payant, donc la version gratuite laissait encore défiler. À l’inverse, les avis 5 étoiles saluaient souvent le fait de pouvoir utiliser l’essentiel gratuitement. Ce qui est gratuit sépare nettement les notes."
+     "Le point le plus fréquent : masquer les publications suggérées était payant, donc la version gratuite laissait encore défiler. À l’inverse, les avis 5 étoiles saluaient souvent le fait de pouvoir utiliser l’essentiel gratuitement. Ce qui est gratuit fait nettement la différence entre les bonnes et les mauvaises notes."
     ],
     [
      "Quelles fonctions sont demandées ?",
@@ -2813,11 +2835,11 @@
     ],
     [
      "Que vérifier en choisissant une app ?",
-     "Cinq points évitent la plupart des raisons des mauvaises notes : les publications suggérées sont-elles masquées gratuitement ; la connexion se fait-elle sur la page officielle de chaque service ; les limites Temps d’écran restent-elles sur les services choisis ; pouvez-vous changer de compte si vous en avez plusieurs ; pouvez-vous ouvrir l’app officielle quand vous avez besoin des Stories ou des appels."
+     "Vérifier ces cinq points permet d’éviter la plupart des causes de mauvaises notes : les publications suggérées sont-elles masquées gratuitement ; la connexion se fait-elle sur la page officielle de chaque service ; les limites Temps d’écran restent-elles sur les services choisis ; pouvez-vous changer de compte si vous en avez plusieurs ; pouvez-vous ouvrir l’app officielle quand vous avez besoin des Stories ou des appels."
     ],
     [
      "Comment minulo a-t-il utilisé ces résultats ?",
-     "minulo masque gratuitement les publications suggérées. La connexion se fait sur la page officielle de chaque service et minulo ne garde jamais votre mot de passe. En revanche, publier des Stories, les appels et les messages vocaux ne fonctionnent pas non plus dans minulo. Si vous en avez besoin, vous pouvez ouvrir l’app officielle pendant un nombre de minutes choisi."
+     "minulo masque gratuitement les publications suggérées. La connexion se fait sur la page officielle de chaque service et minulo ne garde jamais votre mot de passe. En revanche, la publication de Stories, les appels et les messages vocaux ne fonctionnent pas non plus dans minulo. Si vous en avez besoin, vous pouvez ouvrir l’app officielle pendant un nombre de minutes choisi."
     ]
    ],
    "disclose": "Cette page est écrite par le développeur de minulo. SocialLite est une app du même type que minulo, donc un concurrent. Les avis sont publics sur l’App Store. Nous avons collecté ceux du 1er février au 6 septembre et du 14 au 18 septembre 2026 (les avis du 7 au 13 septembre n’y sont pas) : 1 405 au total, dont 484 de 1 à 3 étoiles. Les chiffres par catégorie du tableau portent sur les 1 355 avis publiés jusqu’au 6 septembre (dont 466 de 1 à 3 étoiles). Publié le {date}.",
@@ -2825,7 +2847,13 @@
    "more": "Alternatives à SocialLite",
    "moreHref": "sociallite-alternatives.html",
    "faq": "Comparatif des apps qui masquent les Reels",
-   "faqHref": "alternatives.html"
+   "faqHref": "alternatives.html",
+   "src": [
+    [
+     "App Store (États-Unis) : SocialLite-Block Reels&Shorts",
+     "https://apps.apple.com/us/app/sociallite-block-reels-shorts/id6757661674"
+    ]
+   ]
   },
   "it": {
    "title": "Cosa non piace delle app che bloccano Reels e Shorts: abbiamo letto tutte le 1.405 recensioni di SocialLite sull’App Store (2026)",
@@ -2833,7 +2861,7 @@
    "cols": [
     "Critica",
     "Numero (sulle 466 recensioni da 1 a 3 stelle fino al 6 settembre)",
-    "Quanto più spesso che nei voti alti",
+    "Quante volte più frequente rispetto ai voti alti",
     "Cosa controllare scegliendo un’app"
    ],
    "rows": [
@@ -2913,7 +2941,7 @@
     ],
     [
      "Cosa dicevano le recensioni sulla versione gratuita?",
-     "La critica più frequente: nascondere i post consigliati era a pagamento, quindi la versione gratuita lasciava ancora scorrere. Nelle recensioni a 5 stelle, invece, si lodava spesso il poter usare gratis le funzioni principali. Ciò che è gratuito divide nettamente i voti."
+     "La critica più frequente: nascondere i post consigliati era a pagamento, quindi con la versione gratuita si continuava a scorrere. Nelle recensioni a 5 stelle, invece, si lodava spesso il poter usare gratis le funzioni principali. Ciò che è gratuito divide nettamente i voti."
     ],
     [
      "Quali funzioni vengono richieste?",
@@ -2925,7 +2953,7 @@
     ],
     [
      "Come ha usato minulo questi risultati?",
-     "minulo nasconde gratis i post consigliati. L’accesso avviene sulla pagina ufficiale di ogni servizio e minulo non vede mai la tua password. Invece pubblicare Storie, le chiamate e i messaggi vocali non funzionano nemmeno dentro minulo. Quando ti servono, puoi aprire l’app ufficiale per un numero di minuti scelto."
+     "minulo nasconde gratis i post consigliati. L’accesso avviene sulla pagina ufficiale di ogni servizio e minulo non vede mai la tua password. Invece la pubblicazione delle Storie, le chiamate e i messaggi vocali non funzionano nemmeno dentro minulo. Quando ti servono, puoi aprire l’app ufficiale per un numero di minuti scelto."
     ]
    ],
    "disclose": "Questa pagina è scritta dallo sviluppatore di minulo. SocialLite è un’app dello stesso tipo di minulo, quindi un concorrente. Le recensioni sono pubbliche sull’App Store. Abbiamo raccolto quelle dal 1° febbraio al 6 settembre e dal 14 al 18 settembre 2026 (mancano quelle dal 7 al 13 settembre): 1.405 in tutto, 484 delle quali da 1 a 3 stelle. I numeri per categoria della tabella riguardano le 1.355 recensioni fino al 6 settembre (466 delle quali da 1 a 3 stelle). Pubblicato il {date}.",
@@ -3029,7 +3057,7 @@
     ],
     [
      "Worauf sollte ich bei der Wahl einer App achten?",
-     "Fünf Punkte vermeiden die meisten Gründe für schlechte Bewertungen: ob empfohlene Beiträge kostenlos ausgeblendet werden; ob die Anmeldung auf der offiziellen Seite jedes Dienstes erfolgt; ob die Bildschirmzeit-Sperren bei den gewählten Diensten bleiben; ob man bei mehreren Konten wechseln kann; ob man die offizielle App öffnen kann, wenn man Stories oder Anrufe braucht."
+     "Wer auf fünf Punkte achtet, vermeidet die meisten Gründe für schlechte Bewertungen: ob empfohlene Beiträge kostenlos ausgeblendet werden; ob die Anmeldung auf der offiziellen Seite jedes Dienstes erfolgt; ob die Bildschirmzeit-Sperren bei den gewählten Diensten bleiben; ob man zwischen mehreren Konten wechseln kann; ob man die offizielle App öffnen kann, wenn man Stories oder Anrufe braucht."
     ],
     [
      "Wie hat minulo diese Ergebnisse genutzt?",
@@ -3222,7 +3250,7 @@
     ],
     [
      "Which one should I choose?",
-     "SocialLite suits you if you don't want to miss Instagram notifications or you value a long list of ratings. minulo suits you if you also want TikTok or Threads cleaned up, want the same thing on your computer, or want the official apps locked so you land in minulo instead. Both are free to try."
+     "SocialLite suits you if you don't want to miss Instagram notifications or you value a large number of ratings. minulo suits you if you also want TikTok or Threads cleaned up, want the same thing on your computer, or want the official apps locked so you land in minulo instead. Both are free to try."
     ],
     [
      "Is minulo free?",
@@ -3422,7 +3450,7 @@
   },
   "es": {
    "title": "minulo o SocialLite: dos apps que ocultan los Reels y mantienen tus mensajes (2026)",
-   "lede": "Las dos apps abren las redes sociales en su propia vista, ocultan los Reels, los Shorts y las publicaciones recomendadas, y dejan intactos tus mensajes directos. SocialLite tiene muchas más valoraciones y admite notificaciones push de Instagram y Snapchat. minulo funciona con 10 servicios, entre ellos TikTok, Threads, Pinterest y LinkedIn, tiene app para Mac para Safari y Chrome, y ocultar es gratis. Si quieres notificaciones, te conviene SocialLite; si también quieres limpiar TikTok y otros, te conviene minulo.",
+   "lede": "Las dos apps abren las redes sociales en su propia vista, ocultan los Reels, los Shorts y las publicaciones recomendadas, y dejan intactos tus mensajes directos. SocialLite tiene muchas más valoraciones y admite notificaciones push de Instagram y Snapchat. minulo funciona con 10 servicios, entre ellos TikTok, Threads, Pinterest y LinkedIn, tiene app para Mac que funciona en Safari y Chrome, y ocultar es gratis. Si quieres notificaciones, te conviene SocialLite; si también quieres limpiar TikTok y otros, te conviene minulo.",
    "cols": [
     "",
     "minulo",
@@ -3488,7 +3516,7 @@
    "qa": [
     [
      "¿Qué diferencia hay entre minulo y SocialLite?",
-     "Funcionan de forma muy parecida: las dos abren las redes sociales en su propia vista, ocultan los Reels y las recomendaciones y mantienen los mensajes directos. Las diferencias están en cuántos servicios cubren (minulo, 10, entre ellos TikTok, Threads, Pinterest y LinkedIn), en las notificaciones (SocialLite admite push de Instagram y Snapchat), en el uso fuera del iPhone (minulo tiene app para Mac para Safari y Chrome) y en la trayectoria (SocialLite tiene muchas más valoraciones)."
+     "Funcionan de forma muy parecida: las dos abren las redes sociales en su propia vista, ocultan los Reels y las recomendaciones y mantienen los mensajes directos. Las diferencias están en cuántos servicios cubren (minulo, 10, entre ellos TikTok, Threads, Pinterest y LinkedIn), en las notificaciones (SocialLite admite push de Instagram y Snapchat), en el uso fuera del iPhone (minulo tiene app para Mac que funciona en Safari y Chrome) y en la trayectoria (SocialLite tiene muchas más valoraciones)."
     ],
     [
      "¿Cuál debería elegir?",
@@ -3582,7 +3610,7 @@
     ],
     [
      "Quale scegliere?",
-     "SocialLite fa per te se non vuoi perdere le notifiche di Instagram o dai peso a tante recensioni. minulo fa per te se vuoi ripulire anche TikTok o Threads, vuoi lo stesso sul computer o vuoi bloccare le app ufficiali per finire su minulo. Puoi provarle entrambe gratis."
+     "SocialLite fa per te se non vuoi perdere le notifiche di Instagram o preferisci un'app con tante recensioni. minulo fa per te se vuoi ripulire anche TikTok o Threads, vuoi la stessa cosa anche sul computer o vuoi bloccare le app ufficiali per finire su minulo. Puoi provarle entrambe gratis."
     ],
     [
      "minulo è gratis?",
@@ -3735,7 +3763,7 @@
      "Di setelan minulo untuk Instagram, nyalakan <b>Semua tab kecuali DM</b>.",
      "Opsional: biarkan minulo mengunci aplikasi Instagram resmi dengan Durasi Layar. Setelah itu, mengetuk ikon Instagram seperti biasa akan membuka Instagram khusus DM di minulo, jadi Anda tidak kembali ke Reels karena kebiasaan."
     ],
-    "after": "Menyembunyikan itu gratis. TikTok punya setelan \"Semua tab kecuali DM\" yang sama."
+    "after": "Fitur sembunyikan ini gratis. TikTok punya setelan \"Semua tab kecuali DM\" yang sama."
    },
    "qa": [
     [
@@ -4036,7 +4064,7 @@
    "qa": [
     [
      "Instagram 有只用私訊的模式嗎？",
-     "就我們查到的範圍，沒有。不過開啟 minulo 免費的「私訊以外的分頁」，就能打開只剩私訊的 IG。Instagram 本身讓成人切換到「追蹤中」動態，或設定每日使用時間提醒，但 Reels 分頁和探索還是在。minulo 這類 App 是在 Instagram 網站之上，加上一個只有私訊的畫面。"
+     "就我們查到的範圍，沒有。不過開啟 minulo 免費的「私訊以外的分頁」，就能打開只剩私訊的 IG。Instagram 本身雖然可以讓成人帳號切換到「追蹤中」動態，或設定每日使用時間提醒，但 Reels 分頁和探索還是在。minulo 這類 App 是在 Instagram 網站之上，加上一個只有私訊的畫面。"
     ],
     [
      "群組聊天還能用嗎？",
@@ -4699,7 +4727,7 @@
      [
       "<p>minulo membuka situs web resmi Instagram di dalam app dengan Reels, Jelajahi, postingan yang disarankan, dan iklan disembunyikan. Anda memilih apa yang disembunyikan satu per satu, dan menyembunyikan itu gratis.</p>",
       "<p>minulo bisa mengunci app Instagram resmi dengan Durasi Layar iPhone; layar blokir menawarkan untuk membuka minulo sebagai gantinya. Blokir gratis berlaku hingga 2 jam setiap kali, dan Anda bisa memulainya lagi kapan saja. Jadwal, blokir lebih dari 2 jam, dan Mode Ketat (tanpa buka blokir instan) ada di minulo Pro.</p>",
-      "<p>minulo dirilis pada September 2026 dan ulasannya masih sedikit. Tidak ada versi Android.</p>"
+      "<p>minulo dirilis pada September 2026 dan ulasannya masih sedikit. minulo juga ada di Android.</p>"
      ]
     ]
    ],
@@ -4835,7 +4863,7 @@
      [
       "<p>minulo เปิดเว็บไซต์ทางการของ Instagram ภายในแอป โดยซ่อน Reels สำรวจ โพสต์แนะนำ และโฆษณา คุณเลือกได้ทีละรายการว่าจะซ่อนอะไร และการซ่อนใช้ได้ฟรี</p>",
       "<p>minulo ล็อกแอป Instagram ทางการได้ด้วยเวลาหน้าจอของ iPhone และหน้าจอที่ถูกปิดกั้นจะมีปุ่มให้เปิด minulo แทน การบล็อกแบบฟรีได้ครั้งละไม่เกิน 2 ชั่วโมง และเริ่มใหม่ได้ทุกเมื่อ การตั้งเวลา การบล็อกนานกว่า 2 ชั่วโมง และโหมดเข้มงวด (ปลดบล็อกทันทีไม่ได้) อยู่ใน minulo Pro</p>",
-      "<p>minulo เปิดตัวในเดือนกันยายน 2026 จึงยังมีคะแนนรีวิวไม่มาก และไม่มีเวอร์ชัน Android</p>"
+      "<p>minulo เปิดตัวในเดือนกันยายน 2026 จึงยังมีคะแนนรีวิวไม่มาก</p>"
      ]
     ]
    ],
@@ -4926,7 +4954,7 @@
    "rows": [
     [
      "<b>Giới hạn thời gian hằng ngày của Instagram</b>",
-     "Không. Tính toàn bộ Instagram.",
+     "Không. Tính cho toàn bộ Instagram.",
      "Hiện lời nhắc sau thời gian bạn đặt. Không chặn."
     ],
     [
@@ -4936,7 +4964,7 @@
     ],
     [
      "<b>Thời gian sử dụng của iPhone</b>",
-     "Không. Cả ứng dụng đến iOS 26; theo danh mục (như Mạng xã hội) trên iOS 27.",
+     "Không. Tính cho cả ứng dụng (iOS 26 trở về trước); theo danh mục (như Mạng xã hội) trên iOS 27.",
      "Chặn bằng mật mã. Tin nhắn cũng bị chặn."
     ],
     [
@@ -4963,22 +4991,22 @@
       "<p><b>iOS 26 trở về trước</b></p>",
       "<ol style=\"margin:8px 0 0;padding-left:1.3em;color:var(--ink2)\"><li>Mở Cài đặt và chạm vào Thời gian sử dụng.</li><li>Chạm vào Giới hạn ứng dụng, rồi Thêm giới hạn.</li><li>Chạm vào tên danh mục, chọn Instagram, chạm vào Tiếp và đặt thời gian.</li><li>Theo mặc định, giới hạn có thể bỏ qua. Để giới hạn có hiệu lực thật, hãy đặt mật mã Thời gian sử dụng và bật tùy chọn chặn khi hết giới hạn (Block at End of Limit).</li></ol>",
       "<p><b>iOS 27</b></p>",
-      "<ol style=\"margin:8px 0 0;padding-left:1.3em;color:var(--ink2)\"><li>Mở Cài đặt, chạm vào Thời gian sử dụng, rồi Thời gian cho phép.</li><li>Đặt mỗi ngày được dùng một danh mục như Mạng xã hội trong bao lâu.</li><li>Nếu ứng dụng khai báo một trang web có liên kết, Thời gian cho phép áp dụng cho cả hai (Apple).</li></ol>"
+      "<ol style=\"margin:8px 0 0;padding-left:1.3em;color:var(--ink2)\"><li>Mở Cài đặt, chạm vào Thời gian sử dụng, rồi Thời gian cho phép.</li><li>Đặt thời gian được dùng mỗi ngày cho một danh mục, như Mạng xã hội.</li><li>Nếu ứng dụng khai báo một trang web có liên kết, Thời gian cho phép áp dụng cho cả hai (Apple).</li></ol>"
      ]
     ],
     [
      "Ẩn Reels mà vẫn nhắn tin (với minulo)",
      [
       "<p>minulo mở trang web chính thức của Instagram bên trong ứng dụng và ẩn Reels, Khám phá, bài viết gợi ý và quảng cáo. Bạn chọn ẩn từng mục, và việc ẩn là miễn phí.</p>",
-      "<p>minulo có thể khóa ứng dụng Instagram chính thức bằng Thời gian sử dụng của iPhone; màn hình bị chặn sẽ đề nghị mở minulo thay thế. Mỗi lần chặn miễn phí kéo dài tối đa 2 giờ, và bạn có thể bắt đầu lại bất cứ lúc nào. Lịch trình, chặn lâu hơn 2 giờ và Chế độ nghiêm ngặt (không bỏ chặn ngay được) có trong minulo Pro.</p>",
-      "<p>minulo ra mắt vào tháng 9 năm 2026 nên chưa có nhiều đánh giá. Không có phiên bản Android.</p>"
+      "<p>minulo có thể khóa ứng dụng Instagram chính thức bằng Thời gian sử dụng của iPhone; màn hình chặn sẽ gợi ý mở minulo thay thế. Mỗi lần chặn miễn phí kéo dài tối đa 2 giờ, và bạn có thể bắt đầu lại bất cứ lúc nào. Lịch trình, chặn lâu hơn 2 giờ và Chế độ nghiêm ngặt (không bỏ chặn ngay được) có trong minulo Pro.</p>",
+      "<p>minulo ra mắt vào tháng 9 năm 2026 nên chưa có nhiều đánh giá. minulo cũng có trên Android, và ở đó thông báo của ứng dụng bị chặn vẫn đến.</p>"
      ]
     ]
    ],
    "qa": [
     [
      "Có thể đặt giới hạn thời gian chỉ cho Reels của Instagram không?",
-     "Tính đến tháng 10 năm 2026, chúng tôi không tìm thấy, cả trong trang trợ giúp chính thức của Instagram lẫn trong Thời gian sử dụng của iPhone. Cả hai đều áp dụng cho toàn bộ Instagram (hoặc một danh mục, trên iOS 27)."
+     "Tính đến tháng 10 năm 2026, chúng tôi không tìm thấy cài đặt như vậy, cả trong trang trợ giúp chính thức của Instagram lẫn trong Thời gian sử dụng của iPhone. Cả hai đều áp dụng cho toàn bộ Instagram (hoặc một danh mục, trên iOS 27)."
     ],
     [
      "Làm sao để giới hạn thời gian xem Reels trên Instagram?",
@@ -5107,7 +5135,7 @@
      [
       "<p>minulo открывает официальный сайт Instagram внутри приложения и скрывает Reels, «Интересное», рекомендуемые публикации и рекламу. Что скрывать, вы выбираете по пунктам, и скрытие бесплатно.</p>",
       "<p>minulo может заблокировать официальное приложение Instagram через «Экранное время» iPhone; на экране блокировки будет предложено открыть minulo. Бесплатная блокировка длится до 2 часов за раз, и ее можно запустить снова в любой момент. Расписания, блокировка дольше 2 часов и строгий режим (без мгновенной разблокировки) доступны в minulo Pro.</p>",
-      "<p>minulo вышел в сентябре 2026 года, и оценок пока мало. Версии для Android нет.</p>"
+      "<p>minulo вышел в сентябре 2026 года, и оценок пока мало. Версия для Android есть в Google Play с 23 ноября 2026 года.</p>"
      ]
     ]
    ],
@@ -5239,7 +5267,7 @@
      [
       "<p>minulo 會在 App 裡打開 Instagram 官方網站，並隱藏 Reels、探索、推薦貼文和廣告。要隱藏哪些可以一項一項選，隱藏功能免費。</p>",
       "<p>minulo 可以用 iPhone 的「螢幕使用時間」鎖定官方 Instagram App，被擋的畫面會提供改開 minulo 的按鈕。免費封鎖每次最多 2 小時，隨時可以再開始。排程、超過 2 小時的封鎖和「嚴格模式」（無法立即解除封鎖）屬於 minulo Pro。</p>",
-      "<p>minulo 於 2026 年 9 月推出，目前評分還不多。沒有 Android 版。</p>"
+      "<p>minulo 於 2026 年 9 月推出，目前評分還不多。iPhone 和 Android 都能用。</p>"
      ]
     ]
    ],
