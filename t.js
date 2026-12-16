@@ -249,6 +249,8 @@
       for(var gq=0;gq<gps.length;gq++){
         try{
           var par=gps[gq].parentNode; if(!par) continue;
+          /* 12/16 北林さん「ヘッダーには常に両方」：ヘッダー（.nav）の中は Android の人にも App Store を残す */
+          if(par.closest&&par.closest('.nav')) continue;
           var ass=par.querySelectorAll('a[href*="apps.apple.com"][href*="id6809352229"]');
           for(var ar=0;ar<ass.length;ar++){ if(ass[ar].parentNode===par && !ass[ar].classList.contains('pillcta') && !ass[ar].classList.contains('fdock-btn')) ass[ar].style.display='none'; }
         }catch(e){}
