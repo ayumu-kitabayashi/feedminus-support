@@ -188,10 +188,8 @@
   try{
     var nvT=new URLSearchParams(location.search).get('ref')==='test-android';
     var nv=document.querySelector('.nav');
-    if(nv&&!nvT&&(device==='iphone'||device==='ipad'||device==='mac')){
-      var ngs=nv.querySelectorAll('.gplay');
-      if(ngs.length){ for(var ni=0;ni<ngs.length;ni++) ngs[ni].style.display='none'; nv.style.setProperty('--nbh','40px'); }
-    }
+    /* 12/16 北林さん「ヘッダーには常に App Store と Google Play の両方」：新しいヘッダー（同じ高さの丸いボタン2つ）では
+       App Store が縮まないので、上の 11/28 の隠し方はやめた。 */
     /* 11/29（sa1129/17-en-cta-audit.md）：iPhone・iPad の人には、トップのヒーローと最後の行の Play のバッジも出さない。11/24 の前と同じ
        「丸いボタン＋App Store」の形に戻す（.nav のある13のトップだけ）。Mac・Windows・Android と ?ref=test-android は今のまま。 */
     if(nv&&!nvT&&(device==='iphone'||device==='ipad')){
