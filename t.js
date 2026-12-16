@@ -182,6 +182,18 @@
     var sb=document.querySelector('#msb a[data-pos="sticky"]');
     if(sb&&device==='android') sb.href=playRef(page+'-sticky');
   }catch(e){}
+  /* 12/16（sa1130/aso-1028/17-play-console-acquisition.md）：Play Console の獲得の表は URL にじかに付いた utm_source だけを拾い
+     （chatgpt.com は出る）、referrer の中の utm は「指定なし」に混ざっていた。referrer の中と同じ値を URL にじかにも付ける。 */
+  try{
+    var pls=document.querySelectorAll('a[href^="https://play.google.com/store/apps/details?id=app.feedminus"]');
+    for(var pi=0;pi<pls.length;pi++){
+      var ph=pls[pi].getAttribute('href');
+      if(ph.indexOf('&utm_source=')>-1) continue;
+      var pr=/[?&]referrer=([^&#]*)/.exec(ph), pq=new URLSearchParams(pr?decodeURIComponent(pr[1]):'');
+      var pc=pq.get('utm_campaign')||(page+'-link');
+      pls[pi].setAttribute('href',ph+'&utm_source=minulo.app&utm_medium=site&utm_campaign='+encodeURIComponent(pc));
+    }
+  }catch(e){}
   /* 11/28（dl-drop-1127 §8）：トップのヘッダーの Google Play のバッジは、iPhone・iPad・Mac の人には出さず、App Store のバッジを
      11/24 の前と同じ高さ 40px に戻す。11/24 に Play を並べてから、iPhone の幅（400px 以下）では App Store が 27px に縮み、
      ChatGPT から en/ に来た iPhone の人のヘッダーの App Store の押下が 7日で8回 → 4日で0回になった。Android・Windows ほかは今のまま。 */
