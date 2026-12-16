@@ -864,14 +864,16 @@ html body .fstate{padding-left:max(16px,env(safe-area-inset-left,0px));padding-r
 
 <!-- head:start -->
 <style>
-.navbar.hbar{position:sticky;top:0;z-index:60;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;padding-top:env(safe-area-inset-top)}
-.navbar.hbar::before{content:"";position:absolute;inset:0;background:rgba(255,249,242,.78);-webkit-backdrop-filter:saturate(1.5) blur(16px);backdrop-filter:saturate(1.5) blur(16px);box-shadow:0 1px 0 rgba(23,24,29,.06),0 10px 30px -18px rgba(23,24,29,.35);opacity:0;transform-origin:top;transition:opacity .3s ease-out,transform .3s ease-out}
-.navbar.hbar.scrolled::before{opacity:1;transform:scaleY(.875)}
+.navbar.hbar{position:sticky;top:0;z-index:60;background:#FBF7EC;transition:background-color .25s ease-out;padding-bottom:4px;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;padding-top:calc(env(safe-area-inset-top) + 10px)}
+html{scroll-padding-top:100px}
 .navbar.hbar .wrap{position:relative}
-.hbar .nav{height:64px;gap:22px;transition:transform .3s ease-out}
-.hbar.scrolled .nav{transform:translateY(-4px)}
-.hbar .nav .home img{height:20px;width:auto;transition:transform .3s ease-out;transform-origin:left center}
-.hbar.scrolled .nav .home img{transform:scale(.92)}
+/* 12/16 北林さん：浮いた白い角丸の帯（見本 Nani!? の形・色は minulo） */
+.hbar .nav{height:76px;gap:14px;padding:0 14px 0 16px;background:rgba(255,255,255,.92);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border:1px solid rgba(23,24,29,.07);border-radius:22px;box-shadow:0 1px 2px rgba(23,24,29,.04),0 8px 24px -10px rgba(23,24,29,.14);transition:box-shadow .3s ease-out,transform .3s ease-out}
+.navbar.hbar.scrolled{background:transparent}
+.hbar.scrolled .nav{box-shadow:0 1px 2px rgba(23,24,29,.05),0 14px 32px -12px rgba(23,24,29,.24)}
+.hbar .nav .home{display:inline-flex;align-items:center;gap:10px}
+.hbar .nav .home .hicon{width:44px;height:44px;border-radius:12px;flex:none;box-shadow:0 1px 3px rgba(23,24,29,.12)}
+.hbar .nav .home img:not(.hicon){height:20px;width:auto}
 .hbar .hl{display:flex;gap:4px;margin-left:8px}
 .hbar .hl a{padding:8px 12px;border-radius:999px;font-size:14px;font-weight:600;color:rgba(23,24,29,.72);transition:background .2s ease-out,color .2s ease-out}
 .hbar .hl a:hover{background:rgba(86,99,232,.09);color:#17181D}
@@ -890,14 +892,14 @@ html body .fstate{padding-left:max(16px,env(safe-area-inset-left,0px));padding-r
 .hpill.ios:active{box-shadow:0 1px 0 #3E49C4}
 .hpill.and:active{box-shadow:0 1px 0 rgba(23,24,29,.10)}
 @media (max-width:860px){.hbar .hl{display:none}}
-@media (max-width:520px){.hbar .nav{gap:8px}.hbar .nav .home img{height:17px}.hbar .navbtns{gap:6px}.hbar .langmenu summary{width:34px;height:34px}.hpill{height:34px;padding:0 11px 0 10px;gap:5px;font-size:13px}.hpill svg{width:15px;height:15px}}
+@media (max-width:520px){.hbar .nav{gap:8px}.hbar .nav{padding:0 8px 0 9px;border-radius:20px;height:66px}.hbar .nav .home{gap:7px}.hbar .nav .home .hicon{width:36px;height:36px;border-radius:10px}.hbar .nav .home img:not(.hicon){height:16px}.hbar .navbtns{gap:6px}.hbar .langmenu summary{width:34px;height:34px}.hpill{height:34px;padding:0 11px 0 10px;gap:5px;font-size:13px}.hpill svg{width:15px;height:15px}}
+@media (max-width:440px){.hbar .nav .home img:not(.hicon){display:none}}
 @media (max-width:374px){.hpill .w2{display:none}.hbar .langmenu summary{width:32px;height:32px}}
 @media (prefers-reduced-motion:no-preference){.hbar .langmenu[open] ul{animation:hDrop .22s ease-out}@keyframes hDrop{from{opacity:0;transform:translateY(-6px) scale(.98)}to{opacity:1;transform:none}}}
-@media (prefers-reduced-motion:reduce){.navbar.hbar::before,.hbar .nav,.hbar .nav .home img,.hpill{transition:none}}
+@media (prefers-reduced-motion:reduce){.hbar .nav,.hpill{transition:none}}
 </style>
 <div class="navbar hbar" id="hbar"><div class="wrap"><div class="nav">
-  <a class="home" href="#top"><img src="../logo-trim.png" alt="minulo" width="135" height="22"></a>
-  <nav class="hl"><a href="#can">Cosa fa</a><a href="#price">Prezzi</a><a href="#faq">Domande frequenti</a></nav>
+  <a class="home" href="#top"><img class="hicon" src="../app-icon-96.png" alt="" width="40" height="40"><img src="../logo-trim.png" alt="minulo" width="135" height="22"></a>
   <div class="navbtns">
     <details class="langmenu"><summary aria-label="Scegli la lingua" title="Scegli la lingua"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg></summary><ul><li><a href="../" hreflang="ja" lang="ja"><span class="flag" aria-hidden="true">🇯🇵</span>日本語</a></li><li><a href="../en/" hreflang="en" lang="en"><span class="flag" aria-hidden="true"><svg class="flag-en" width="21" height="14" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><svg x="0" y="0" width="15" height="20" viewBox="0 0 15 20"><rect width="15" height="20" fill="#B22234"/><rect y="1.538" width="15" height="1.538" fill="#fff"/><rect y="4.615" width="15" height="1.538" fill="#fff"/><rect y="7.692" width="15" height="1.538" fill="#fff"/><rect y="10.769" width="15" height="1.538" fill="#fff"/><rect y="13.846" width="15" height="1.538" fill="#fff"/><rect y="16.923" width="15" height="1.538" fill="#fff"/><rect width="9" height="10.77" fill="#3C3B6E"/><g fill="#fff"><circle cx="2" cy="2" r=".7"/><circle cx="4.5" cy="2" r=".7"/><circle cx="7" cy="2" r=".7"/><circle cx="3.25" cy="4.2" r=".7"/><circle cx="5.75" cy="4.2" r=".7"/><circle cx="2" cy="6.4" r=".7"/><circle cx="4.5" cy="6.4" r=".7"/><circle cx="7" cy="6.4" r=".7"/><circle cx="3.25" cy="8.6" r=".7"/><circle cx="5.75" cy="8.6" r=".7"/></g></svg><svg x="15" y="0" width="15" height="20" viewBox="15 0 22.5 30"><rect width="60" height="30" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" stroke="#C8102E" stroke-width="2"/><path d="M30,0V30M0,15H60" stroke="#fff" stroke-width="10"/><path d="M30,0V30M0,15H60" stroke="#C8102E" stroke-width="6"/></svg><rect x=".25" y=".25" width="29.5" height="19.5" fill="none" stroke="rgba(0,0,0,.18)" stroke-width=".5"/></svg></span>English</a></li><li><a href="../de/" hreflang="de" lang="de"><span class="flag" aria-hidden="true">🇩🇪</span>Deutsch</a></li><li><a href="../fr/" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span>Français</a></li><li><a href="../es/" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span>Español</a></li><li><a href="../pt/" hreflang="pt-BR" lang="pt-BR"><span class="flag" aria-hidden="true">🇧🇷</span>Português</a></li><li><a href="../it/" hreflang="it" lang="it" aria-current="true"><span class="flag" aria-hidden="true">🇮🇹</span>Italiano</a></li><li><a href="../ko/" hreflang="ko" lang="ko"><span class="flag" aria-hidden="true">🇰🇷</span>한국어</a></li><li><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant"><span class="flag" aria-hidden="true">🇹🇼</span>繁體中文</a></li><li><a href="../id/" hreflang="id" lang="id"><span class="flag" aria-hidden="true">🇮🇩</span>Bahasa Indonesia</a></li><li><a href="../th/" hreflang="th" lang="th"><span class="flag" aria-hidden="true">🇹🇭</span>ไทย</a></li><li><a href="../vi/" hreflang="vi" lang="vi"><span class="flag" aria-hidden="true">🇻🇳</span>Tiếng Việt</a></li><li><a href="../ru/" hreflang="ru" lang="ru"><span class="flag" aria-hidden="true">🇷🇺</span>Русский</a></li></ul></details>
     <a class="store sm hpill ios" href="https://apps.apple.com/app/id6809352229?pt=129109285&amp;ct=it-top-nav&amp;mt=8" aria-label="Scarica su App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.6.9-.8 0-1.9-.9-3.1-.8-1.6 0-3.1.9-3.9 2.4-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.7 2.4 3 2.4 1.2-.1 1.6-.8 3.1-.8 1.4 0 1.8.8 3.1.8 1.3 0 2.1-1.2 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7 0 0-2.5-1-2.6-3.8zM14 5.6c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span>App<span class="w2"> Store</span></span></a>
