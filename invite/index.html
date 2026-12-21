@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>minulo</title>
+<link rel="icon" href="/icon-32.png">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#FFF9F2;color:#17181D;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI",Roboto,Meiryo,sans-serif;text-align:center}
+main{padding:24px}
+p{margin:6px 0;font-size:17px;font-weight:700}
+.btns{display:none;margin-top:22px;gap:12px;flex-wrap:wrap;justify-content:center}
+.btns a{display:inline-block;padding:12px 20px;border-radius:999px;background:#5663E8;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<p>Opening minulo…</p>
+<p lang="ja">minulo を開いています…</p>
+<div class="btns" id="btns">
+<a id="ios" href="https://apps.apple.com/app/id6809352229">App Store</a>
+<a id="gp" href="https://play.google.com/store/apps/details?id=app.feedminus">Google Play</a>
+</div>
+</main>
+<script>
+(function(){
+  var c='';
+  try{ c=(new URLSearchParams(location.search).get('c')||''); }catch(e){}
+  if(!/^[A-Za-z0-9]{1,64}$/.test(c)) c='';
+  var ios=c?'https://apps.apple.com/redeem?ctx=offercodes&id=6809352229&code='+c:'https://apps.apple.com/app/id6809352229';
+  var gp='https://play.google.com/store/apps/details?id=app.feedminus'+(c?'&referrer=invite_'+c:'');
+  document.getElementById('ios').setAttribute('href',ios);
+  document.getElementById('gp').setAttribute('href',gp);
+  var ua=navigator.userAgent||'';
+  var to=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1)?ios:/Android/i.test(ua)?gp:'';
+  if(to){ setTimeout(function(){ location.replace(to); },150); }
+  else { document.getElementById('btns').style.display='flex'; }
+})();
+</script>
+<script src="/t.js" defer></script>
+</body>
+</html>
