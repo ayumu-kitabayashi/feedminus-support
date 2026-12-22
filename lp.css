@@ -170,3 +170,8 @@ html body .navbar.hbar{background:var(--paper)!important}html body .navbar.hbar.
 @media (min-width:821px){html body .fhero .grid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important}html:lang(ja){--h1:4.4vw}}
 @media (prefers-reduced-motion:reduce){html body .ftag svg,html body .ftag svg *{opacity:1!important;stroke-dashoffset:0!important;transform:none!important;scale:none!important}}
 @media (min-width:821px){html:lang(zh-Hant){--h1:4.4vw}}
+
+/* 12/22 点検（lp-qa-1222）：言語の一覧が画面の左に切れる・低い画面で最後の言語に届かない／指の端末の / に Mac のバッジが出る */
+html body .hbar .langmenu ul{max-height:calc(100vh - 150px)!important;max-height:calc(100dvh - 150px)!important;overflow-y:auto!important}
+@media (max-width:520px){html body .hbar .langmenu{position:static!important}html body .hbar .langmenu ul{right:0!important;left:auto!important}}
+@media (hover:none) and (pointer:coarse){html body .macdl{display:none!important}}

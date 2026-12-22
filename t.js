@@ -260,7 +260,7 @@
         try{
           var pa=pls[pj], pc=new URL(pa.href).searchParams.get('ct')||(page+'-'+(pa.getAttribute('data-pos')||'pill'));
           pa.href=playRef(pc);
-          for(var pn=pa.firstChild;pn;pn=pn.nextSibling){ if(pn.nodeType===3&&pn.nodeValue.indexOf('App Store')>=0){ pn.nodeValue=pn.nodeValue.replace('App Store','Google Play'); break; } }
+          for(var pn=pa.firstChild;pn;pn=pn.nextSibling){ if(pn.nodeType===3&&pn.nodeValue.indexOf('App Store')>=0){ pn.nodeValue=pn.nodeValue.replace('the App Store','App Store').replace(/dall[’']App Store/,'da App Store').replace(/l[’']App Store/,'App Store').replace('en el App Store','en App Store').replace('na App Store','no App Store').replace('im App Store','bei App Store').replace('App Store','Google Play'); break; } }
         }catch(e){}
       }
       /* 12/1（android-sources-1201.md）：Play と App Store のバッジが同じ行にある所（13のトップと日本語のトップ / のヘッダー・ヒーロー・最後）は、
