@@ -142,6 +142,12 @@
     window.addEventListener('scroll',onScroll,{passive:true});
   }catch(e){}
 
+  /* / の頁の中の言語の案内（.mlang）も、固定だとヘッダーの店のボタンに重なって押せない。LP では頁の頭へ移す（12/22） */
+  try{
+    var ml=document.querySelector('.mlang');
+    if(ml&&document.querySelector('.navbar.hbar')){ ml.style.position='relative'; document.body.insertBefore(ml,document.body.firstChild); }
+  }catch(e){}
+
   /* 言語の案内の1行（上の hint が決まり、lh=on で、閉じていない人だけ）。文はリンクの1文だけ。 */
   if(hint&&lh==='on'&&!hint.closed){
     try{
@@ -165,7 +171,9 @@
         a.addEventListener('click',function(){ send('site_lang_hint_click',hp); });
         var c=document.createElement('button'); c.type='button'; c.setAttribute('aria-label',ht[1]); c.textContent='×';
         c.addEventListener('click',function(){ d.parentNode&&d.parentNode.removeChild(d); try{localStorage.setItem('m_lang_hint_closed','1');}catch(e){} send('site_lang_hint_close',hp); });
-        d.appendChild(a); d.appendChild(c); document.head.appendChild(st); document.body.appendChild(d);
+        d.appendChild(a); d.appendChild(c); document.head.appendChild(st);
+        /* LP（.navbar.hbar）では重ねずに頁の頭へ置く。固定だとヘッダーの店のボタンが隠れて押せない（12/22） */
+        if(document.querySelector('.navbar.hbar')){ d.style.position='relative'; document.body.insertBefore(d,document.body.firstChild); } else document.body.appendChild(d);
         send('site_lang_hint_shown',hp);
       }
     }catch(e){}
