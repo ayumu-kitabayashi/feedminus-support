@@ -327,6 +327,23 @@
       }catch(e){}
     })(plays[q]);
   }
+  /* 12/22（sa1130/cpp-students-1221 §4-3）：App Store のカスタムプロダクトページ（CPP）へ向ける ppid の表。
+     決め方は 頁で決める（CPP_PAGE）→ 入口で決める（CPP_SRC）の順で、最初に当たった1つだけ付ける。同じ頁に2つの ppid は付けない。
+     入口で決めるのは英語の頁（/en/）だけ（CPP は en-US・en-GB だけのため）。リンクにもう ppid があるときは替えない。Android で Play に替わったリンクは対象外（App Store のリンクだけ）。
+     stu＝学生・試験と寝る前（米英）6fdb8a54（12/22 承認）。CPP-A（a111e226・cpp-sociallite-1218 §4 の4頁）は新しい版の承認の日に
+     CPP_PAGE へ 'a' の4行を足す（今は入れない）。戻すときは表を空にする。site_store_click に cpp を載せて PostHog で分ける。 */
+  var CPP_ID={stu:'6fdb8a54-4520-45ad-b088-1a7043896cee'};
+  var CPP_PAGE={'/en/reels-blocker-for-college-students':'stu','/en/quit-social-media-before-exams':'stu','/en/stop-using-phone-in-class':'stu',
+    '/en/how-to-stop-brain-rot':'stu','/en/study-focus':'stu','/en/reduce-screen-time-as-a-student':'stu',
+    '/en/youtube-for-studying-without-shorts':'stu','/en/average-screen-time-college-students':'stu'};
+  var CPP_SRC=[[/^(meta-|metatest-|ig-bio|tt-bio|yt-)/,'stu']];
+  var cpp='';
+  try{
+    var cpPath=location.pathname.replace(/\/index\.html$/,'/').replace(/\.html$/,'').replace(/\/$/,'');
+    if(CPP_PAGE.hasOwnProperty(cpPath)) cpp=CPP_PAGE[cpPath];
+    else if(/^\/en(\/|$)/.test(cpPath)) for(var ci=0;ci<CPP_SRC.length;ci++){ if(CPP_SRC[ci][0].test(String(src).toLowerCase())){ cpp=CPP_SRC[ci][1]; break; } }
+    if(!CPP_ID[cpp]) cpp='';
+  }catch(e){ cpp=''; }
   var links=document.querySelectorAll('a[href*="apps.apple.com"][href*="id6809352229"]');
   for(var i=0;i<links.length;i++){
     (function(a){
@@ -349,8 +366,11 @@
           ct=(slug(src.replace(/\.(com|io|dev|jp|net|org|co\.kr|me|app)$/,'')).slice(0,14).replace(/[-.]+$/,'')+'_'+pid).slice(0,40).replace(/[-._]+$/,'');
         }
         u.searchParams.set('pt','129109285'); u.searchParams.set('ct',ct); u.searchParams.set('mt','8');
+        var lc='';
+        if(cpp&&!u.searchParams.get('ppid')){ u.searchParams.set('ppid',CPP_ID[cpp]); lc=cpp; }
         a.href=u.toString();
-        a.addEventListener('click',function(){ send('site_store_click',{ct:ct,where:(old||'')+sx,pos:pos,device:device}); });
+        var cp={ct:ct,where:(old||'')+sx,pos:pos,device:device}; if(lc) cp.cpp=lc;
+        a.addEventListener('click',function(){ send('site_store_click',cp); });
       }catch(e){}
     })(links[i]);
   }
