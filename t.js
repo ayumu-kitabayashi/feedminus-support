@@ -6,6 +6,68 @@
    11/24 から：読み込んだときに画面に出ていたか（visible・hidden・prerender の1語）と読み込みの種類（navigate など）、初めて画面に出たか（site_seen）。
    11/29 から：ブラウザの時間帯の名前（America/New_York などの1語。tz）。国ごとに数えるため。 */
 (function(){
+  /* 12/22（sa1130/ja-top-h1-lang-1222.md）：日本語のトップ（/）を、日本語以外のブラウザの人が開いたときだけ、h1 の字をその人の言語のトップの h1 と同じ文に替える
+     （文は各言語の index.html の h1 から build.py で取ったもの・新しい訳は無い）。h1 の lang も合わせ、書体と大きさはその言語のトップと同じにする。h1 の下に行は足さない。
+     替えるのは、ブラウザの一番目の言語が下の12言語のどれかの人だけ。日本語の人・言語の分からない人・12言語に無い人（H1_OTHER が空のとき）・検索のロボットは今のまま。
+     HTML は変えないので、JS を動かさない読み手には日本語の h1 のまま見える。新しく送るものは無い（言語は今までの blang で分かる）。
+     ちらつき：t.js が動いた時点で日本語の h1 を見えなくし、Fraunces が要る言語は書体が届いてから（待つのは 300ms まで）入れ替える。行は元の出方（mLine）でもう一度出る。
+     戻すとき：H1_ON を 0 にする。 */
+  try{
+    var H1_ON=1, H1_OTHER='';
+    var H1T={
+    'en':['en',['Say bye-bye to Instagram Reels.','Just the Reels '],1,600,'4vw','8.8vw','',''],
+    'de':['de',['Sag nur den Instagram Reels','Tschüss '],1,600,'4vw','8.8vw','',''],
+    'es':['es',['Dile adiós','solo a los Reels de Instagram '],1,600,'4vw','8.8vw','',''],
+    'pt':['pt-BR',['Diga tchau','só para os Reels do Instagram '],1,600,'4vw','8.8vw','',''],
+    'it':['it',['Di’ ciao ciao','solo ai Reels di Instagram '],1,600,'4vw','8.8vw','',''],
+    'id':['id',['Bilang dadah','cuma ke Reels Instagram '],1,600,'4vw','8.8vw','',''],
+    'vi':['vi',['Tạm biệt Reels Instagram.','Chỉ Reels thôi nhé '],1,600,'4vw','8.8vw','',''],
+    'fr':['fr',['Dites bye-bye aux Reels Instagram.','Juste aux Reels '],1,600,'3.4vw','7.8vw','',''],
+    'ru':['ru',['Попрощайтесь с Reels в\u00a0Instagram.','Только с\u00a0Reels '],0,600,'3.4vw','7.8vw','',''],
+    'th':['th',['โบกมือลาแค่','Reels ของ Instagram '],0,700,'4vw','8.8vw','normal',''],
+    'ko':['ko',['인스타 릴스만','바이바이 '],0,700,'4.9vw','10.4vw','keep-all',''],
+    'zh-hant':['zh-Hant',['只跟 IG 的 Reels','說掰掰 '],0,700,'4.4vw','10.4vw','normal','strict']};
+    var H1SYS='-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","Hiragino Sans","Hiragino Kaku Gothic ProN","Apple SD Gothic Neo","Noto Sans JP","Noto Sans KR","Noto Sans Thai",system-ui,sans-serif';
+    var H1FR='"Fraunces",Georgia,"Times New Roman",serif';
+    var hxP=location.pathname;
+    if(H1_ON&&(hxP==='/'||hxP==='/index.html')&&String(document.documentElement.lang||'').toLowerCase()==='ja'){
+      var hxL=String((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();
+      var hxK=/^zh-(hant|tw|hk|mo)\b/.test(hxL)?'zh-hant':hxL.split(/[-_]/)[0];
+      var hxB=/bot|crawl|spider|slurp|lighthouse|headless|preview|gpt|claude|perplexity/i.test(navigator.userAgent||'')||navigator.webdriver;
+      if(hxK&&hxK!=='ja'&&!H1T.hasOwnProperty(hxK)&&H1_OTHER&&!/^zh$/.test(hxK)) hxK=H1_OTHER;
+      var hxT=H1T.hasOwnProperty(hxK)?H1T[hxK]:null;
+      var hxH=document.querySelector('.fhero h1.serif'), hxW=hxH&&hxH.querySelector('.mwave');
+      if(hxT&&hxH&&hxW&&!hxB&&!hxH.getAttribute('data-h1l')){
+        hxH.setAttribute('data-h1l',hxK);
+        var hxDone=0, hxShow=function(){
+          if(hxDone) return; hxDone=1;
+          try{
+            var fr=document.createDocumentFragment(), ls=hxT[1];
+            for(var hi2=0;hi2<ls.length;hi2++){
+              var sp=document.createElement('span'); sp.className='ln'; sp.style.setProperty('--i',String(hi2));
+              sp.appendChild(document.createTextNode(ls[hi2]));
+              if(hi2===ls.length-1) sp.appendChild(hxW);
+              fr.appendChild(sp);
+              if(hi2<ls.length-1) fr.appendChild(document.createElement('br'));
+            }
+            while(hxH.firstChild) hxH.removeChild(hxH.firstChild);
+            hxH.appendChild(fr);
+            hxH.lang=hxT[0];
+            var hs=hxH.style;
+            hs.fontFamily=hxT[2]?H1FR:H1SYS; hs.fontWeight=String(hxT[3]); hs.fontVariationSettings=hxT[2]?'"SOFT" 100':'normal';
+            hs.setProperty('--h1',hxT[4]); hs.setProperty('--h1s',hxT[5]);
+            if(hxT[6]) hs.wordBreak=hxT[6]; if(hxT[7]) hs.lineBreak=hxT[7];
+          }catch(e){}
+          hxH.style.visibility='';
+        };
+        if(hxT[2]&&document.fonts&&document.fonts.load){
+          hxH.style.visibility='hidden';
+          try{ document.fonts.load('600 1em "Fraunces"',hxT[1].join(' ')).then(hxShow,hxShow); }catch(e){ hxShow(); }
+          setTimeout(hxShow,300);
+        } else hxShow();
+      }
+    }
+  }catch(e){ try{ var hxE=document.querySelector('.fhero h1.serif'); if(hxE) hxE.style.visibility=''; }catch(e2){} }
   var KEY='phc_B8s9xLNrx8Eg8DPWqLQDN3WGHBEbQwqpQiXDKTxxVJY4', HOST='https://us.i.posthog.com/i/v0/e/';
   var ss; try{ss=window.sessionStorage;}catch(e){}
   function get(k){try{return ss&&ss.getItem(k);}catch(e){return null;}}
